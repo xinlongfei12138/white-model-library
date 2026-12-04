@@ -1,6 +1,8 @@
 """入库人工确认过的白模作品，作品链接从 WHITE_NOTE_URLS 逐行读取。"""
 
 import argparse
+import hashlib
+import json
 from html.parser import HTMLParser
 import os
 from pathlib import Path
@@ -19,11 +21,15 @@ MAX_HTML_BYTES = 5 * 1024 * 1024
 MAX_MEDIA_BYTES = 250 * 1024 * 1024
 
 
+class NoteUnavailable(ValueError):
+    pass
+
+
 def note_id_from_url(url):
     parts = urlsplit(url)
     match = NOTE_PATH.fullmatch(parts.path)
     if parts.scheme != "https" or parts.netloc != "www.xiaohongshu.com" or not match:
-        raise ValueError("需要 www.xiaohongshu.com 的完整作品链接")
+        raise NoteUnavailable("需要 www.xiaohongshu.com 的完整作品链接")
     return match[1]
 
 
@@ -39,14 +45,17 @@ class CheckedRedirects(HTTPRedirectHandler):
         self.allowed = allowed
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        redirect = urlsplit(newurl)
+        if redirect.netloc == "www.xiaohongshu.com" and redirect.path in {"/login", "/404"}:
+            raise NoteUnavailable("匿名请求无法打开作品页")
         if not self.allowed(newurl):
-            raise ValueError("跳转后的地址不符合来源要求")
+            raise NoteUnavailable("跳转后的地址不符合来源要求")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def fetch(url, allowed):
     if not allowed(url):
-        raise ValueError("来源地址无效")
+        raise NoteUnavailable("来源地址无效")
     request = Request(url, headers={"User-Agent": "lingxi-white-model-library/1"})
     return build_opener(CheckedRedirects(allowed)).open(request, timeout=30)
 
@@ -81,14 +90,14 @@ def read_note(url, note_id):
     with fetch(url, lambda target: note_id_from_url(target) == note_id) as response:
         body = response.read(MAX_HTML_BYTES + 1)
     if len(body) > MAX_HTML_BYTES:
-        raise ValueError("作品页面超过 5 MiB")
+        raise NoteUnavailable("作品页面超过 5 MiB")
     page = NoteHTML()
     page.feed(body.decode("utf-8"))
     title = page.metadata.get("og:title", "").removesuffix(" - 小红书").strip()
     author = page.metadata.get("author", "").strip() or page.author.strip()
     media_url = page.metadata.get("og:video", "")
     if not title or not author or not is_video_url(media_url):
-        raise ValueError("公开作品页缺少标题、作者或视频")
+        raise NoteUnavailable("公开作品页缺少标题、作者或视频")
     return title, author, media_url
 
 
@@ -98,10 +107,10 @@ def download_video(url, target):
         for block in iter(lambda: response.read(256 * 1024), b""):
             size += len(block)
             if size > MAX_MEDIA_BYTES:
-                raise ValueError("视频超过 250 MiB")
+                raise NoteUnavailable("视频超过 250 MiB")
             output.write(block)
     if not size:
-        raise ValueError("视频为空")
+        raise NoteUnavailable("视频为空")
 
 
 def main():
@@ -114,6 +123,12 @@ def main():
     args = parser.parse_args()
 
     urls = os.environ.get("WHITE_NOTE_URLS", "").splitlines()
+    verified_media = os.environ.get("WHITE_VERIFIED_MEDIA", "").strip()
+    if verified_media:
+        candidate = json.loads(verified_media)
+        if urls or not isinstance(candidate, dict):
+            parser.error("核验过的视频与作品链接须分别运行")
+        urls = [candidate["sourceUrl"]]
     seen = set()
     failures = 0
     with tempfile.TemporaryDirectory(prefix="white-model-curated-") as directory:
@@ -126,8 +141,18 @@ def main():
                 note_id = note_id_from_url(url)
                 if note_id in seen:
                     continue
-                title, author, media_url = read_note(url, note_id)
+                if verified_media:
+                    title = candidate["title"]
+                    author = candidate["creator"]
+                    media_url = candidate["mediaUrl"]
+                else:
+                    title, author, media_url = read_note(url, note_id)
                 download_video(media_url, video)
+                if verified_media:
+                    with video.open("rb") as stream:
+                        digest = hashlib.file_digest(stream, "sha256").hexdigest()
+                    if digest != candidate["sha256"]:
+                        raise NoteUnavailable("视频与本地核验样片的 SHA-256 不一致")
                 command = [
                     sys.executable, str(ROOT / "ingest.py"), "--input", str(video),
                     "--id", f"xhs:{note_id}", "--title", title, "--creator", author,
@@ -139,11 +164,16 @@ def main():
                     command.extend(("--tag", tag))
                 subprocess.run(command, check=True)
                 seen.add(note_id)
-            except (OSError, ValueError, subprocess.SubprocessError) as error:
+            except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as error:
                 # 分享参数和视频地址只用于请求，日志仅记录条目位置和失败类型。
-                reason = f"HTTP {error.code}" if isinstance(error, HTTPError) else type(error).__name__
-                if isinstance(error, URLError) and not isinstance(error, HTTPError):
+                if isinstance(error, HTTPError):
+                    reason = f"HTTP {error.code}"
+                elif isinstance(error, NoteUnavailable):
+                    reason = str(error)
+                elif isinstance(error, URLError):
                     reason = f"连接失败 ({type(error.reason).__name__})"
+                else:
+                    reason = type(error).__name__
                 print(f"第 {index} 条作品同步失败 ({reason})", file=sys.stderr)
                 failures += 1
     print(f"白模作品入库 {len(seen)} 条，失败 {failures} 条")
