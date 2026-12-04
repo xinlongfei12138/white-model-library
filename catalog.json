@@ -121,6 +121,131 @@
   ],
   "items": [
     {
+      "id": "xhs:6af5d9b4000000002c00d743",
+      "title": "一颗番茄出没！提示词",
+      "originalTitle": "一颗番茄出没！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af5d9b4000000002c00d743",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 9.1,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e031b2fa7135d0f92caad15c9f491b23953290ad1263578f8dbe4aec91118f97.jpg",
+        "sha256": "e031b2fa7135d0f92caad15c9f491b23953290ad1263578f8dbe4aec91118f97",
+        "sizeBytes": 6497
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-bae7b7c7cd6dc142c382779ecae9c55134c4263fcccceee057a5ec6f08d920dd.mp4",
+        "sha256": "bae7b7c7cd6dc142c382779ecae9c55134c4263fcccceee057a5ec6f08d920dd",
+        "sizeBytes": 1374640
+      }
+    },
+    {
+      "id": "xhs:6af696c6000000001601a96a",
+      "title": "纳斯达克摇!提示词",
+      "originalTitle": "纳斯达克摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af696c6000000001601a96a",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 14.666667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ba3ec72e4d3d977d7157e2430e4ff7c26542a63642cddae5ebde9fa32bea32a6.jpg",
+        "sha256": "ba3ec72e4d3d977d7157e2430e4ff7c26542a63642cddae5ebde9fa32bea32a6",
+        "sizeBytes": 11590
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-7903065199386309fa48d3482a898e4554b760185aa491b0f74ce9656cb36080.mp4",
+        "sha256": "7903065199386309fa48d3482a898e4554b760185aa491b0f74ce9656cb36080",
+        "sizeBytes": 2352631
+      }
+    },
+    {
+      "id": "xhs:6af724140000000024032c3a",
+      "title": "瓜蛋摇!提示词",
+      "originalTitle": "瓜蛋摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af724140000000024032c3a",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 16.866667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-30ec43b35b674edf8b1a7fde56ed0bf1ad13d37fcf285cbb193ceddac53b3d4b.jpg",
+        "sha256": "30ec43b35b674edf8b1a7fde56ed0bf1ad13d37fcf285cbb193ceddac53b3d4b",
+        "sizeBytes": 7238
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6c186e1cd078a5c01fa0d39a572af9923b8299525256965ee4479aed9a210bcf.mp4",
+        "sha256": "6c186e1cd078a5c01fa0d39a572af9923b8299525256965ee4479aed9a210bcf",
+        "sizeBytes": 2275876
+      }
+    },
+    {
+      "id": "xhs:6af7ed1a000000001603163e",
+      "title": "果妈摇!提示词",
+      "originalTitle": "果妈摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af7ed1a000000001603163e",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 15.233333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ddf72bb0391658b4a990336357307380e284f648e628457eff0352446d777572.jpg",
+        "sha256": "ddf72bb0391658b4a990336357307380e284f648e628457eff0352446d777572",
+        "sizeBytes": 10339
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-eeb9c972a1bce4b85b06c933646d99b3762bfc0120ea1204c33a2ef71a9f79ef.mp4",
+        "sha256": "eeb9c972a1bce4b85b06c933646d99b3762bfc0120ea1204c33a2ef71a9f79ef",
+        "sizeBytes": 2832195
+      }
+    },
+    {
+      "id": "xhs:6af909ff00000000160181a8",
+      "title": "mequedo!提示词",
+      "originalTitle": "mequedo!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af909ff00000000160181a8",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 14.633333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-98827bbecf1fcc81fca3e08ea3d8002165479ca9d4b2e9a149b89c53a477240a.jpg",
+        "sha256": "98827bbecf1fcc81fca3e08ea3d8002165479ca9d4b2e9a149b89c53a477240a",
+        "sizeBytes": 7792
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-ca33f12e3097b9d3bb265ef6aa3c047334507c6b4cb193665c5067ab0fc454d7.mp4",
+        "sha256": "ca33f12e3097b9d3bb265ef6aa3c047334507c6b4cb193665c5067ab0fc454d7",
+        "sizeBytes": 1898190
+      }
+    },
+    {
       "id": "xhs:6af9e676000000002303f443",
       "title": "情呀爱呀!手势舞",
       "originalTitle": "情呀爱呀!手势舞",
@@ -871,6 +996,31 @@
       }
     },
     {
+      "id": "xhs:6b0e9ce40000000026005572",
+      "title": "白模舞蹈视频，可拿走直接用，提示词",
+      "originalTitle": "白模舞蹈视频，可拿走直接用，提示词",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0e9ce40000000026005572",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 18.01873,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-6b70fc08bb4d7cc266cc14f7c8c6020163d1bbeaa9683b5317c5c9e22a158899.jpg",
+        "sha256": "6b70fc08bb4d7cc266cc14f7c8c6020163d1bbeaa9683b5317c5c9e22a158899",
+        "sizeBytes": 5725
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-03a65c4d27514e1187ae968aa02277b924bda395da42473deb84179a36bf26a0.mp4",
+        "sha256": "03a65c4d27514e1187ae968aa02277b924bda395da42473deb84179a36bf26a0",
+        "sizeBytes": 2366706
+      }
+    },
+    {
       "id": "xhs:6b0ecaca000000002400dfe7",
       "title": "这把剑，斩断了什么？",
       "originalTitle": "这把剑，斩断了什么？",
@@ -968,6 +1118,31 @@
         "assetName": "video-68aa3b36c2d8d8afc71dba48883501818448aff01b2168714ad6d83a9680c354.mp4",
         "sha256": "68aa3b36c2d8d8afc71dba48883501818448aff01b2168714ad6d83a9680c354",
         "sizeBytes": 4238292
+      }
+    },
+    {
+      "id": "xhs:6b0fedf30000000030002f14",
+      "title": "巴啦啦舞蹈复刻，可直接使用，提示词：",
+      "originalTitle": "巴啦啦舞蹈复刻，可直接使用，提示词：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0fedf30000000030002f14",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 13.188957,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-59e4fb945ebbddd2a6b456c019f9f65a2f77ef324e5945ea5a1a3519a12e645c.jpg",
+        "sha256": "59e4fb945ebbddd2a6b456c019f9f65a2f77ef324e5945ea5a1a3519a12e645c",
+        "sizeBytes": 7732
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a68d2736189c805deb6b09fc933b29aeef49b3f2942dd1a9fb372463f27394f7.mp4",
+        "sha256": "a68d2736189c805deb6b09fc933b29aeef49b3f2942dd1a9fb372463f27394f7",
+        "sizeBytes": 1920887
       }
     },
     {
