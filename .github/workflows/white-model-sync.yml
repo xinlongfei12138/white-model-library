@@ -32,12 +32,14 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: 校验并同步供稿
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+          GH_NO_UPDATE_NOTIFIER: '1'
           VERIFY_RELEASE: ${{ inputs.verify_release }}
           WHITE_NOTE_URLS: ${{ inputs.white_note_urls }}
           WHITE_VERIFIED_MEDIA: ${{ inputs.verified_media }}
@@ -47,12 +49,10 @@ jobs:
           python3 catalog.py validate
           python3 -m unittest discover -v
           queue=.github/white-model-import.json
-          if [ "$USE_REVIEWED_BATCH" = true ]; then
-            export WHITE_VERIFIED_MEDIA="$(cat "$queue")"
-          fi
-          if { [ "$VERIFY_RELEASE" = true ] || [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ] || python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; } && ! command -v ffmpeg >/dev/null; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq ffmpeg
+          if { [ "$VERIFY_RELEASE" = true ] || [ "$USE_REVIEWED_BATCH" = true ] || [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ] || python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; } && ! command -v ffmpeg >/dev/null; then
+            echo "安装 FFmpeg"
+            sudo timeout 120s apt-get update -qq
+            sudo timeout 120s apt-get install -y -qq ffmpeg
           fi
           if [ "$VERIFY_RELEASE" = true ]; then
             cp catalog.json "$RUNNER_TEMP/smoke-catalog.json"
@@ -66,19 +66,30 @@ jobs:
             ffprobe -v error -select_streams v:0 -show_entries stream=width,height "$RUNNER_TEMP/downloaded.mp4"
           fi
           status=0
-          if [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ]; then
-            python3 xhs_curated.py --repo "$GITHUB_REPOSITORY" --category "${WHITE_CLASSIFICATION%%/*}" --subcategory "${WHITE_CLASSIFICATION#*/}" || status=$?
-          fi
-          if [ "$USE_REVIEWED_BATCH" = true ] && [ "$status" -eq 0 ]; then
-            git rm -- "$queue"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          publish_catalog() {
+            python3 catalog.py validate
+            git add catalog.json
+            if ! git diff --cached --quiet; then
+              git commit -m "同步白模视频目录"
+              git push
+            fi
+          }
+          if [ "$USE_REVIEWED_BATCH" = true ]; then
+            count=$(python3 -c 'import json,sys; print(len(json.load(open(sys.argv[1]))))' "$queue")
+            for (( offset=0; offset<count; offset+=8 )); do
+              echo "处理白模队列第 $((offset+1)) 条起的批次"
+              export WHITE_VERIFIED_MEDIA="$(python3 -c 'import json,sys; start=int(sys.argv[2]); print(json.dumps(json.load(open(sys.argv[1]))[start:start+8]))' "$queue" "$offset")"
+              python3 -u xhs_curated.py --repo "$GITHUB_REPOSITORY" || status=$?
+              publish_catalog
+            done
+            if [ "$status" -eq 0 ]; then
+              git rm -- "$queue"
+            fi
+          elif [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ]; then
+            python3 -u xhs_curated.py --repo "$GITHUB_REPOSITORY" --category "${WHITE_CLASSIFICATION%%/*}" --subcategory "${WHITE_CLASSIFICATION#*/}" || status=$?
           fi
           python3 sync.py --repo "$GITHUB_REPOSITORY" || status=$?
-          if ! git diff --quiet -- catalog.json || ! git diff --cached --quiet; then
-            python3 catalog.py validate
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add catalog.json
-            git commit -m "同步白模视频目录"
-            git push
-          fi
+          publish_catalog
           exit "$status"
