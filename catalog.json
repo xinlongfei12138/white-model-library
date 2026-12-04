@@ -271,6 +271,31 @@
       }
     },
     {
+      "id": "xhs:6afad529000000002b002579",
+      "title": "扒舞DAY BY DAY，已镜像，可以直接用",
+      "originalTitle": "扒舞DAY BY DAY，已镜像，可以直接用",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afad529000000002b002579",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 18.877868,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-fdcd2f445ce617ef601275a0cd258e5a1b716aa946f94a68f3866bf6d3ac7356.jpg",
+        "sha256": "fdcd2f445ce617ef601275a0cd258e5a1b716aa946f94a68f3866bf6d3ac7356",
+        "sizeBytes": 7904
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-463b59b4cdab689a5f0825249dd2f998c9e141396f21062fd45e0d639102b0a8.mp4",
+        "sha256": "463b59b4cdab689a5f0825249dd2f998c9e141396f21062fd45e0d639102b0a8",
+        "sizeBytes": 1957272
+      }
+    },
+    {
       "id": "xhs:6afbd877000000001802772e",
       "title": "灰色摇提示词",
       "originalTitle": "灰色摇提示词",
@@ -396,6 +421,31 @@
       }
     },
     {
+      "id": "xhs:6afec9a4000000001802a7a9",
+      "title": "扒舞恋爱的条件，已慢放，可以直接用",
+      "originalTitle": "扒舞恋爱的条件，已慢放，可以直接用",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afec9a4000000001802a7a9",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [],
+      "durationSeconds": 13.723016,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-43eb5747bcce2f356de31b25d6005eb116379f3fa1aa5a37f0785b668e59e02a.jpg",
+        "sha256": "43eb5747bcce2f356de31b25d6005eb116379f3fa1aa5a37f0785b668e59e02a",
+        "sizeBytes": 12679
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-22d2737d37da7ee093d2f2b9c7a9093c76f0b0ebb919960c4fedf521a72e386e.mp4",
+        "sha256": "22d2737d37da7ee093d2f2b9c7a9093c76f0b0ebb919960c4fedf521a72e386e",
+        "sizeBytes": 1401242
+      }
+    },
+    {
       "id": "xhs:6afed8f2000000002203baf1",
       "title": "覆面瓜蛋摇!提示词",
       "originalTitle": "覆面瓜蛋摇!提示词",
@@ -418,6 +468,56 @@
         "assetName": "video-1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a.mp4",
         "sha256": "1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a",
         "sizeBytes": 2878240
+      }
+    },
+    {
+      "id": "xhs:6b001fc8000000002b0247c7",
+      "title": "愿人生常驻，上上上上上升期～,提示词如下",
+      "originalTitle": "愿人生常驻，上上上上上升期～,提示词如下",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b001fc8000000002b0247c7",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 20.340726,
+      "width": 720,
+      "height": 1254,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4b4a0ffd52ccf6e6d16b6162808b3723888c1bc303d346d483c1884eef0f5c90.jpg",
+        "sha256": "4b4a0ffd52ccf6e6d16b6162808b3723888c1bc303d346d483c1884eef0f5c90",
+        "sizeBytes": 5637
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f698632bca2ad95234fd6bd2022fb60665ca217f0b1b74b6b6adfd5333f9b6c6.mp4",
+        "sha256": "f698632bca2ad95234fd6bd2022fb60665ca217f0b1b74b6b6adfd5333f9b6c6",
+        "sizeBytes": 1874286
+      }
+    },
+    {
+      "id": "xhs:6b003aa6000000002b01ba04",
+      "title": "优雅到极致的白模舞蹈视频，可以直接用",
+      "originalTitle": "优雅到极致的白模舞蹈视频，可以直接用",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b003aa6000000002b01ba04",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 15.278753,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-69635aaf6383be8370171314f4c1cec8ecad450da8c32113e69f14a9b9359a4a.jpg",
+        "sha256": "69635aaf6383be8370171314f4c1cec8ecad450da8c32113e69f14a9b9359a4a",
+        "sizeBytes": 7895
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-be9b30b5dbbc4d9436fb83199b7dda59ad8f6f9ed300bf7e6ec688bb05a004b8.mp4",
+        "sha256": "be9b30b5dbbc4d9436fb83199b7dda59ad8f6f9ed300bf7e6ec688bb05a004b8",
+        "sizeBytes": 2647175
       }
     },
     {
@@ -671,6 +771,31 @@
       }
     },
     {
+      "id": "xhs:6b055d23000000002a02e470",
+      "title": "猫咪合拍白模视频，可直接替换，生成目标：",
+      "originalTitle": "猫咪合拍白模视频，可直接替换，生成目标：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b055d23000000002a02e470",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 12.236939,
+      "width": 720,
+      "height": 1282,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-575a78d471074e29eb963c04f7dd75ed6e2ea4bb30faeb8941724403c16c5d48.jpg",
+        "sha256": "575a78d471074e29eb963c04f7dd75ed6e2ea4bb30faeb8941724403c16c5d48",
+        "sizeBytes": 9717
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f1c36253c1e768b3257a5ce1bb40f1f09314c3e7d15ae49bd3b2f7588fed135e.mp4",
+        "sha256": "f1c36253c1e768b3257a5ce1bb40f1f09314c3e7d15ae49bd3b2f7588fed135e",
+        "sizeBytes": 1636637
+      }
+    },
+    {
       "id": "xhs:6b0568a4000000002b03ca66",
       "title": "情人碑!",
       "originalTitle": "情人碑!",
@@ -746,6 +871,31 @@
       }
     },
     {
+      "id": "xhs:6b080812000000002a02e4dc",
+      "title": "可复刻，真人不可模仿，提示词：{生成目标}",
+      "originalTitle": "可复刻，真人不可模仿，提示词：{生成目标}",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b080812000000002a02e4dc",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.064,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5285ad64af65031e98a1504127a54f25559874de95fd5a85b81deaefbea54a33.jpg",
+        "sha256": "5285ad64af65031e98a1504127a54f25559874de95fd5a85b81deaefbea54a33",
+        "sizeBytes": 13235
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6cca98460b0d676da256a9bd47361c398f34eae3e03203ee42b14386be93aecd.mp4",
+        "sha256": "6cca98460b0d676da256a9bd47361c398f34eae3e03203ee42b14386be93aecd",
+        "sizeBytes": 1469132
+      }
+    },
+    {
       "id": "xhs:6b0815d90000000018024ff4",
       "title": "呆喵摇!",
       "originalTitle": "呆喵摇!",
@@ -818,6 +968,31 @@
         "assetName": "video-710b43fc1792d26ce11068ee9f9ff9545ce4f4e266d76f5bffe8c7071c5e3f6d.mp4",
         "sha256": "710b43fc1792d26ce11068ee9f9ff9545ce4f4e266d76f5bffe8c7071c5e3f6d",
         "sizeBytes": 1455392
+      }
+    },
+    {
+      "id": "xhs:6b097051000000002b029273",
+      "title": "玫瑰花大盗，可直接替换复刻【编辑目标】",
+      "originalTitle": "玫瑰花大盗，可直接替换复刻【编辑目标】",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b097051000000002b029273",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.219887,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-b96928574fb936797f0fd5fa7461787a6650c9d179cf9a12192820df1ade929b.jpg",
+        "sha256": "b96928574fb936797f0fd5fa7461787a6650c9d179cf9a12192820df1ade929b",
+        "sizeBytes": 9798
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-eb2103165b10146b09e996f6651aa25c1cf9a7cab1860d1ffb16ff55534720c1.mp4",
+        "sha256": "eb2103165b10146b09e996f6651aa25c1cf9a7cab1860d1ffb16ff55534720c1",
+        "sizeBytes": 1146133
       }
     },
     {
@@ -943,6 +1118,31 @@
         "assetName": "video-e7539f5a7a2b57198a692beac4e5282f19323dee6dde7a2aa0e5060df7e8c19b.mp4",
         "sha256": "e7539f5a7a2b57198a692beac4e5282f19323dee6dde7a2aa0e5060df7e8c19b",
         "sizeBytes": 1853642
+      }
+    },
+    {
+      "id": "xhs:6b0d4160000000002b03aa3b",
+      "title": "要抱抱2.0，可直接复刻，生成目标：",
+      "originalTitle": "要抱抱2.0，可直接复刻，生成目标：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0d4160000000002b03aa3b",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 16.021791,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-6327bca85ea1259c86598bd855079024a98678cc6e9739f04fed6e0292c2d027.jpg",
+        "sha256": "6327bca85ea1259c86598bd855079024a98678cc6e9739f04fed6e0292c2d027",
+        "sizeBytes": 8216
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e5a7cc273d197d4afcab04f56ffc866c0f5cac68cfd6d78df64862285f571b10.mp4",
+        "sha256": "e5a7cc273d197d4afcab04f56ffc866c0f5cac68cfd6d78df64862285f571b10",
+        "sizeBytes": 2190402
       }
     },
     {
