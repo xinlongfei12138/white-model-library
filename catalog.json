@@ -321,6 +321,56 @@
       }
     },
     {
+      "id": "xhs:6afa7755000000001802df47",
+      "title": "三人行",
+      "originalTitle": "三人行",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afa7755000000001802df47",
+      "category": "everyday",
+      "subcategory": "walk",
+      "tags": [],
+      "durationSeconds": 11.933333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5b7ea98374835ed64311f39a065be704ef540c45de38b788179e78615a13993e.jpg",
+        "sha256": "5b7ea98374835ed64311f39a065be704ef540c45de38b788179e78615a13993e",
+        "sizeBytes": 7548
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-900c2c16be5d6a5e8402ec38f3ac3ad4767f493e200a3cdfdc462682518fcbac.mp4",
+        "sha256": "900c2c16be5d6a5e8402ec38f3ac3ad4767f493e200a3cdfdc462682518fcbac",
+        "sizeBytes": 1373582
+      }
+    },
+    {
+      "id": "xhs:6afaa6df000000001802eb4f",
+      "title": "控火2",
+      "originalTitle": "控火2",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afaa6df000000001802eb4f",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.173288,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-b865c6d248b7ac0e0474c7e8b63c2373f781947fb78d79475ce8597e78657644.jpg",
+        "sha256": "b865c6d248b7ac0e0474c7e8b63c2373f781947fb78d79475ce8597e78657644",
+        "sizeBytes": 9020
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-aec51f6c2c2d64c74f57115b525862104495b39b2b4821122fac174a135f1188.mp4",
+        "sha256": "aec51f6c2c2d64c74f57115b525862104495b39b2b4821122fac174a135f1188",
+        "sizeBytes": 1198578
+      }
+    },
+    {
       "id": "xhs:6afad529000000002b002579",
       "title": "扒舞DAY BY DAY，已镜像，可以直接用",
       "originalTitle": "扒舞DAY BY DAY，已镜像，可以直接用",
@@ -446,6 +496,31 @@
       }
     },
     {
+      "id": "xhs:6afda4370000000024031270",
+      "title": "过情关",
+      "originalTitle": "过情关",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afda4370000000024031270",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 10.833333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-7e9e23efeecd477babd347fce4588ff2763964edd18a3b9da288ffe4ef99db57.jpg",
+        "sha256": "7e9e23efeecd477babd347fce4588ff2763964edd18a3b9da288ffe4ef99db57",
+        "sizeBytes": 5485
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-06f2b2574bfdb002d5c40b32e2d9c00d3c66f625643528cdb8b958ac176a71d1.mp4",
+        "sha256": "06f2b2574bfdb002d5c40b32e2d9c00d3c66f625643528cdb8b958ac176a71d1",
+        "sizeBytes": 904095
+      }
+    },
+    {
       "id": "xhs:6afe7c63000000002c00c745",
       "title": "覆面江琼摇！提示词",
       "originalTitle": "覆面江琼摇！提示词",
@@ -518,6 +593,31 @@
         "assetName": "video-1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a.mp4",
         "sha256": "1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a",
         "sizeBytes": 2878240
+      }
+    },
+    {
+      "id": "xhs:6aff08bf000000002a01034b",
+      "title": "学功夫练武术",
+      "originalTitle": "学功夫练武术",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aff08bf000000002a01034b",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 15.233333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-696509d523312a627d81f329ff19bb14c7e8306a3dffd31206d69c59b0e1c2c4.jpg",
+        "sha256": "696509d523312a627d81f329ff19bb14c7e8306a3dffd31206d69c59b0e1c2c4",
+        "sizeBytes": 6343
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-1be4f7025205e215bc739a37261baa1c9c0575f6dd0a6fb5e28d076d939338ad.mp4",
+        "sha256": "1be4f7025205e215bc739a37261baa1c9c0575f6dd0a6fb5e28d076d939338ad",
+        "sizeBytes": 2597662
       }
     },
     {
@@ -643,6 +743,56 @@
         "assetName": "video-b87e6b62e9ce10cc6adfdba91a4a44dd5b54a1167fabdd0182b0b1f37951ae3a.mp4",
         "sha256": "b87e6b62e9ce10cc6adfdba91a4a44dd5b54a1167fabdd0182b0b1f37951ae3a",
         "sizeBytes": 1487361
+      }
+    },
+    {
+      "id": "xhs:6b026ad9000000002b01145a",
+      "title": "时空撕裂",
+      "originalTitle": "时空撕裂",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b026ad9000000002b01145a",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 5.133333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8af459c29d81d38216196568c1fa50d6581ffce1fb6246ede851c2fa845304aa.jpg",
+        "sha256": "8af459c29d81d38216196568c1fa50d6581ffce1fb6246ede851c2fa845304aa",
+        "sizeBytes": 5014
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-44bccb9697d6355a222e7cfaec764b483737e0ed6958d14079f9fd7462e4c46a.mp4",
+        "sha256": "44bccb9697d6355a222e7cfaec764b483737e0ed6958d14079f9fd7462e4c46a",
+        "sizeBytes": 1102656
+      }
+    },
+    {
+      "id": "xhs:6b0299b8000000002303f034",
+      "title": "时间在倒数你在左右",
+      "originalTitle": "时间在倒数你在左右",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0299b8000000002303f034",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 14.133333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-7568576315bdb9a948efe170d00238eb5bfaab044d27d7a118132e856f237e27.jpg",
+        "sha256": "7568576315bdb9a948efe170d00238eb5bfaab044d27d7a118132e856f237e27",
+        "sizeBytes": 6299
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0b6c2a046791cd76cee8885103babe9150e81a48bfdd10e360d5e7607c15b887.mp4",
+        "sha256": "0b6c2a046791cd76cee8885103babe9150e81a48bfdd10e360d5e7607c15b887",
+        "sizeBytes": 1974373
       }
     },
     {
@@ -796,6 +946,31 @@
       }
     },
     {
+      "id": "xhs:6b04ebb0000000002a011fd9",
+      "title": "红线",
+      "originalTitle": "红线",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b04ebb0000000002a011fd9",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 9.333333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e948661d49bae450f414ff8e65d42eaa6887d1debe064e2fe852f5f8bba97623.jpg",
+        "sha256": "e948661d49bae450f414ff8e65d42eaa6887d1debe064e2fe852f5f8bba97623",
+        "sizeBytes": 5119
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-facbd39b06a79771de0257b7c843a47079de4b99002ae107ff86e496e49de20e.mp4",
+        "sha256": "facbd39b06a79771de0257b7c843a47079de4b99002ae107ff86e496e49de20e",
+        "sizeBytes": 1359862
+      }
+    },
+    {
       "id": "xhs:6b050fdd000000002b028722",
       "title": "秒睡摇",
       "originalTitle": "秒睡摇",
@@ -868,6 +1043,31 @@
         "assetName": "video-75b5d82b5756195f7486b39bdb874dd833c4917598362961cdfaf4710f0544b3.mp4",
         "sha256": "75b5d82b5756195f7486b39bdb874dd833c4917598362961cdfaf4710f0544b3",
         "sizeBytes": 1996392
+      }
+    },
+    {
+      "id": "xhs:6b062289000000002a01bcb3",
+      "title": "情侣转场",
+      "originalTitle": "情侣转场",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b062289000000002a01bcb3",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 13.2,
+      "width": 720,
+      "height": 1242,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3f632b973116204a3c54c4319359f61bf13614b0ba7676355e4f22903202ed2c.jpg",
+        "sha256": "3f632b973116204a3c54c4319359f61bf13614b0ba7676355e4f22903202ed2c",
+        "sizeBytes": 12646
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-41423d1b479dc2f00b5a44d62f383d67581e82624e624646c90ff1438d5ad1c3.mp4",
+        "sha256": "41423d1b479dc2f00b5a44d62f383d67581e82624e624646c90ff1438d5ad1c3",
+        "sizeBytes": 2114662
       }
     },
     {
