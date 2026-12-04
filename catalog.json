@@ -121,6 +121,31 @@
   ],
   "items": [
     {
+      "id": "xhs:6ae895c300000000340319ed",
+      "title": "扶电线杆滑倒提示词来啦：【生成目标】 以@视频1的白模表演和镜头结构为参考，生成",
+      "originalTitle": "扶电线杆滑倒提示词来啦：【生成目标】 以@视频1的白模表演和镜头结构为参考，生成",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae895c300000000340319ed",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 7.133333,
+      "width": 720,
+      "height": 1282,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d10d5ff77435ba71bad8cea12e259376c413b34664cbdc7b3507015659d2ffaf.jpg",
+        "sha256": "d10d5ff77435ba71bad8cea12e259376c413b34664cbdc7b3507015659d2ffaf",
+        "sizeBytes": 6575
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-8a4c83f84aea8d008fdfb492ff522f85f097d59468885f62a9f2350f121efc19.mp4",
+        "sha256": "8a4c83f84aea8d008fdfb492ff522f85f097d59468885f62a9f2350f121efc19",
+        "sizeBytes": 749213
+      }
+    },
+    {
       "id": "xhs:6ae9c235000000001a0295bf",
       "title": "白模1",
       "originalTitle": "白模1",
@@ -346,6 +371,31 @@
       }
     },
     {
+      "id": "xhs:6ae9eda5000000001a0273f7",
+      "title": "应粉丝需求芮豆摇来啦，提示词：【编辑目标】 以@视频1白模视频为唯一动作、运镜、",
+      "originalTitle": "应粉丝需求芮豆摇来啦，提示词：【编辑目标】 以@视频1白模视频为唯一动作、运镜、",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae9eda5000000001a0273f7",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 14.1,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-40c4753bf064b4b4c3a6d7394af3d7c80f2e3e65770b20ff6264392d56db423f.jpg",
+        "sha256": "40c4753bf064b4b4c3a6d7394af3d7c80f2e3e65770b20ff6264392d56db423f",
+        "sizeBytes": 8652
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a1114412fd12029a807a28318a75778cc9a7f7a8ed91bedc4a6d726a06a568e1.mp4",
+        "sha256": "a1114412fd12029a807a28318a75778cc9a7f7a8ed91bedc4a6d726a06a568e1",
+        "sizeBytes": 3079785
+      }
+    },
+    {
       "id": "xhs:6aeb22b3000000001b033ee4",
       "title": "白模10",
       "originalTitle": "白模10",
@@ -368,6 +418,106 @@
         "assetName": "video-3bfab5e08ac2ce350c850837ab06ce9efa2d4f4e147924ad5357dcdcf9119098.mp4",
         "sha256": "3bfab5e08ac2ce350c850837ab06ce9efa2d4f4e147924ad5357dcdcf9119098",
         "sizeBytes": 1075675
+      }
+    },
+    {
+      "id": "xhs:6aeb2ec9000000001b03282b",
+      "title": "荧光棒舞蹈提示词：【编辑目标】 以@视频1白模视频为唯一动作、队形、运镜和剪辑参",
+      "originalTitle": "荧光棒舞蹈提示词：【编辑目标】 以@视频1白模视频为唯一动作、队形、运镜和剪辑参",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aeb2ec9000000001b03282b",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 10.133333,
+      "width": 720,
+      "height": 1282,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5ea0207fc752acc25e8d039b2c58bc02b0e49320841c694a074db922f24656ef.jpg",
+        "sha256": "5ea0207fc752acc25e8d039b2c58bc02b0e49320841c694a074db922f24656ef",
+        "sizeBytes": 7097
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-de2c38a6731c0cebcaa84d7112fa60423b03a302e4358d28acf1b158bbc463ce.mp4",
+        "sha256": "de2c38a6731c0cebcaa84d7112fa60423b03a302e4358d28acf1b158bbc463ce",
+        "sizeBytes": 1006848
+      }
+    },
+    {
+      "id": "xhs:6aec8b390000000002037b05",
+      "title": "ai同步热舞提示词：【编辑目标】 将 @视频1 转成成品视频，保持原有时长、竖屏",
+      "originalTitle": "ai同步热舞提示词：【编辑目标】 将 @视频1 转成成品视频，保持原有时长、竖屏",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aec8b390000000002037b05",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.133333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a941e8af9c5fd2f494225bdce1240d4aabf14153b7bf7e4752cc0cc8f4969b7d.jpg",
+        "sha256": "a941e8af9c5fd2f494225bdce1240d4aabf14153b7bf7e4752cc0cc8f4969b7d",
+        "sizeBytes": 9963
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f9069bedc0930d1001e01035f9f54cbe1fc91f814b1992cb6523856891bffe9d.mp4",
+        "sha256": "f9069bedc0930d1001e01035f9f54cbe1fc91f814b1992cb6523856891bffe9d",
+        "sizeBytes": 1799352
+      }
+    },
+    {
+      "id": "xhs:6aedd928000000002a029498",
+      "title": "蛇舞，埃及摇！提示词：【编辑目标】 以@视频1白模视频为动作与镜头参考，将人物和",
+      "originalTitle": "蛇舞，埃及摇！提示词：【编辑目标】 以@视频1白模视频为动作与镜头参考，将人物和",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aedd928000000002a029498",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.333333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-faa326e37cbaaeb8273b210d0a5315fe24153e9ee619946d53ac55795631d86c.jpg",
+        "sha256": "faa326e37cbaaeb8273b210d0a5315fe24153e9ee619946d53ac55795631d86c",
+        "sizeBytes": 11681
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-53534f1f80bc1a74b696b2a6d86a93e41efbce40ccdf259104271db384328a2c.mp4",
+        "sha256": "53534f1f80bc1a74b696b2a6d86a93e41efbce40ccdf259104271db384328a2c",
+        "sizeBytes": 2072230
+      }
+    },
+    {
+      "id": "xhs:6aeee680000000001b01e749",
+      "title": "厉娜原谅许飞吧！提示词：【编辑目标】 以 @视频1 已完成的白模视频为唯一编辑母",
+      "originalTitle": "厉娜原谅许飞吧！提示词：【编辑目标】 以 @视频1 已完成的白模视频为唯一编辑母",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aeee680000000001b01e749",
+      "category": "performance",
+      "subcategory": "reaction",
+      "tags": [],
+      "durationSeconds": 14.1,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-aaef74966fec9a2acd3a52ef86e108566d5bba89a824f3971e19bca3f5d8ea02.jpg",
+        "sha256": "aaef74966fec9a2acd3a52ef86e108566d5bba89a824f3971e19bca3f5d8ea02",
+        "sizeBytes": 9464
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-568feeba171dc32b9b17a3380685306560f88bfd16e2afbe3b238d14793b5fb8.mp4",
+        "sha256": "568feeba171dc32b9b17a3380685306560f88bfd16e2afbe3b238d14793b5fb8",
+        "sizeBytes": 2038745
       }
     },
     {
@@ -396,6 +546,31 @@
       }
     },
     {
+      "id": "xhs:6af03179000000000b022385",
+      "title": "巴提巴提！提示词：【编辑目标】 以 @视频1 已完成的白模视频为唯一编辑母版，将",
+      "originalTitle": "巴提巴提！提示词：【编辑目标】 以 @视频1 已完成的白模视频为唯一编辑母版，将",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af03179000000000b022385",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 11.133333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-eea22dea8027d129f6333330564b2bc996351ea921bfb4d51e08dc9695e0440b.jpg",
+        "sha256": "eea22dea8027d129f6333330564b2bc996351ea921bfb4d51e08dc9695e0440b",
+        "sizeBytes": 10638
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-fe24deda0469e16a1c58b48744ef69088e852fe53e358115a6e4bc0076300d64.mp4",
+        "sha256": "fe24deda0469e16a1c58b48744ef69088e852fe53e358115a6e4bc0076300d64",
+        "sizeBytes": 2076834
+      }
+    },
+    {
       "id": "xhs:6af04059000000001802734f",
       "title": "白模12",
       "originalTitle": "白模12",
@@ -418,6 +593,31 @@
         "assetName": "video-8b367cf9dffee62fc2d851672aee4563920b86072a17bf5e5bcf536aace836a5.mp4",
         "sha256": "8b367cf9dffee62fc2d851672aee4563920b86072a17bf5e5bcf536aace836a5",
         "sizeBytes": 480330
+      }
+    },
+    {
+      "id": "xhs:6af1f8ce0000000036018b06",
+      "title": "纳斯达克摇！提示词",
+      "originalTitle": "纳斯达克摇！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af1f8ce0000000036018b06",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 15.2,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3135b2a057e93a7f65ed1ac76ba7d1203264368c898ad56ccecec4badb1f92ae.jpg",
+        "sha256": "3135b2a057e93a7f65ed1ac76ba7d1203264368c898ad56ccecec4badb1f92ae",
+        "sizeBytes": 8598
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-cef57c3d0309428254c6b846406102e0341b85a4ff14c9a00ec22a9461832033.mp4",
+        "sha256": "cef57c3d0309428254c6b846406102e0341b85a4ff14c9a00ec22a9461832033",
+        "sizeBytes": 2708176
       }
     },
     {
