@@ -121,6 +121,131 @@
   ],
   "items": [
     {
+      "id": "xhs:6adde9e60000000033030656",
+      "title": "看完请拿走这个神之八秒挑战提示词谢谢：【生成目标】",
+      "originalTitle": "看完请拿走这个神之八秒挑战提示词谢谢：【生成目标】",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6adde9e60000000033030656",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 18.13483,
+      "width": 1282,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-2aa9b86a578f0bcd2e54b444cdadab7aae7b22b398200e402db0114a6b2b3dc2.jpg",
+        "sha256": "2aa9b86a578f0bcd2e54b444cdadab7aae7b22b398200e402db0114a6b2b3dc2",
+        "sizeBytes": 3802
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-d3f807db143711d9d6ed491efbff277b245fe7af1d4aadb58f311f9a9cd3c7d9.mp4",
+        "sha256": "d3f807db143711d9d6ed491efbff277b245fe7af1d4aadb58f311f9a9cd3c7d9",
+        "sizeBytes": 1978799
+      }
+    },
+    {
+      "id": "xhs:6ade2c4800000000250056b7",
+      "title": "我靠！这高尔夫动作真的绝了",
+      "originalTitle": "我靠！这高尔夫动作真的绝了",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ade2c4800000000250056b7",
+      "category": "sports",
+      "subcategory": "ball",
+      "tags": [],
+      "durationSeconds": 19.1,
+      "width": 854,
+      "height": 480,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-87c5adae86ac863ce193a652e3379f1307306e348e4f70f41ebf8979804729e5.jpg",
+        "sha256": "87c5adae86ac863ce193a652e3379f1307306e348e4f70f41ebf8979804729e5",
+        "sizeBytes": 7242
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-bf8700c6ff6f9c24775af6b0ace51dd2f840d856e2d9d8e5c4159dc35c98c24c.mp4",
+        "sha256": "bf8700c6ff6f9c24775af6b0ace51dd2f840d856e2d9d8e5c4159dc35c98c24c",
+        "sizeBytes": 889285
+      }
+    },
+    {
+      "id": "xhs:6ae1fe77000000002603a2f1",
+      "title": "虞姬-遮面舞",
+      "originalTitle": "虞姬-遮面舞",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae1fe77000000002603a2f1",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 25.151604,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f1baddac37f6f0ff4aa87b01b81d11040cdd16c4da1ee6b2851fe0653661f5ee.jpg",
+        "sha256": "f1baddac37f6f0ff4aa87b01b81d11040cdd16c4da1ee6b2851fe0653661f5ee",
+        "sizeBytes": 5375
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-dbecb908afa5a52b46b2fed43a7b0cd7148e8ef99d33a3201a16b3ef2b3e74b6.mp4",
+        "sha256": "dbecb908afa5a52b46b2fed43a7b0cd7148e8ef99d33a3201a16b3ef2b3e74b6",
+        "sizeBytes": 1798374
+      }
+    },
+    {
+      "id": "xhs:6ae352fa000000003b0151f4",
+      "title": "白模 动作复刻 霸王龙步",
+      "originalTitle": "白模 动作复刻 霸王龙步",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae352fa000000003b0151f4",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 15.166667,
+      "width": 720,
+      "height": 1282,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ef1aa2254efa379aca918ec48773d9a3ff73e530758980595fd1e1c391430718.jpg",
+        "sha256": "ef1aa2254efa379aca918ec48773d9a3ff73e530758980595fd1e1c391430718",
+        "sizeBytes": 6516
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-8fa8e80d39c1f57caec66cc79736d2715550795d30bfe75591650b4412dd0243.mp4",
+        "sha256": "8fa8e80d39c1f57caec66cc79736d2715550795d30bfe75591650b4412dd0243",
+        "sizeBytes": 2452954
+      }
+    },
+    {
+      "id": "xhs:6ae745c5000000000f024283",
+      "title": "指尖火焰动作提示词：【编辑目标】 以@视频1的白模视频为唯一动作、运镜和剪辑参考",
+      "originalTitle": "指尖火焰动作提示词：【编辑目标】 以@视频1的白模视频为唯一动作、运镜和剪辑参考",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae745c5000000000f024283",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 11.766667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e6dd8c07dde55c1e931f1fecccd0283580e1af747759a4e1fcf6b8fa0db43d73.jpg",
+        "sha256": "e6dd8c07dde55c1e931f1fecccd0283580e1af747759a4e1fcf6b8fa0db43d73",
+        "sizeBytes": 9601
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-ba55fc132827ad15d62c4f27197302c89310ffd894fcb7ffb50d6eb5d5090c4a.mp4",
+        "sha256": "ba55fc132827ad15d62c4f27197302c89310ffd894fcb7ffb50d6eb5d5090c4a",
+        "sizeBytes": 1595467
+      }
+    },
+    {
       "id": "xhs:6ae895c300000000340319ed",
       "title": "扶电线杆滑倒提示词来啦：【生成目标】 以@视频1的白模表演和镜头结构为参考，生成",
       "originalTitle": "扶电线杆滑倒提示词来啦：【生成目标】 以@视频1的白模表演和镜头结构为参考，生成",
@@ -2646,6 +2771,31 @@
       }
     },
     {
+      "id": "xhs:6b1155d5000000000b005edd",
+      "title": "女团舞恋爱的条件 ｜ 白膜拆解",
+      "originalTitle": "女团舞恋爱的条件 ｜ 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1155d5000000000b005edd",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 10.356122,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-369764daec4353ca8ad88b81a3a3e927f0c27affd15f4a7bca58af229a20779a.jpg",
+        "sha256": "369764daec4353ca8ad88b81a3a3e927f0c27affd15f4a7bca58af229a20779a",
+        "sizeBytes": 9595
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c3ff14b9c8cda2253ba568da5d4b785ee9023e626d257f7e099784fd14b57e47.mp4",
+        "sha256": "c3ff14b9c8cda2253ba568da5d4b785ee9023e626d257f7e099784fd14b57e47",
+        "sizeBytes": 2281929
+      }
+    },
+    {
       "id": "xhs:6b1164b7000000000b03b5d4",
       "title": "思月摇！复刻提示词⬇️",
       "originalTitle": "思月摇！复刻提示词⬇️",
@@ -2668,6 +2818,56 @@
         "assetName": "video-18cc6728e0722060ca27279ad306d12f20fd69ec3b5ac83e122003e4dd61e66a.mp4",
         "sha256": "18cc6728e0722060ca27279ad306d12f20fd69ec3b5ac83e122003e4dd61e66a",
         "sizeBytes": 2511293
+      }
+    },
+    {
+      "id": "xhs:6b1165e80000000013008267",
+      "title": "超酷的武术剑法 | 白膜拆解",
+      "originalTitle": "超酷的武术剑法 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1165e80000000013008267",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 22.384082,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a5ad19dfd61708d38145be20de87c062910e1dac1e5f3528db2e9b29c2d1790e.jpg",
+        "sha256": "a5ad19dfd61708d38145be20de87c062910e1dac1e5f3528db2e9b29c2d1790e",
+        "sizeBytes": 4366
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5794075b5cab82f62fc6c195f24f3a6fa7f2c411c2d64add62ba19beb3552241.mp4",
+        "sha256": "5794075b5cab82f62fc6c195f24f3a6fa7f2c411c2d64add62ba19beb3552241",
+        "sizeBytes": 1993034
+      }
+    },
+    {
+      "id": "xhs:6b1167c900000000160083e1",
+      "title": "IVE Renegade女团舞 | 白膜拆解",
+      "originalTitle": "IVE Renegade女团舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1167c900000000160083e1",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 17.94907,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-51d0de02090c666cfe156fb84c9cb93b9cd0dc73e8085434d7f6b446122506f3.jpg",
+        "sha256": "51d0de02090c666cfe156fb84c9cb93b9cd0dc73e8085434d7f6b446122506f3",
+        "sizeBytes": 17087
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-7af229973a4d16150a2ebe738dbd2860a56c7585db7e82de8b376f1c6606a8d3.mp4",
+        "sha256": "7af229973a4d16150a2ebe738dbd2860a56c7585db7e82de8b376f1c6606a8d3",
+        "sizeBytes": 3363931
       }
     }
   ]
