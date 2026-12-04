@@ -1,0 +1,37 @@
+name: 白模库同步
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: white-model-library-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 校验并同步供稿
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 catalog.py validate
+          python3 -m unittest discover -v
+          if python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          status=0
+          python3 sync.py --repo "$GITHUB_REPOSITORY" || status=$?
+          if ! git diff --quiet -- catalog.json; then
+            python3 catalog.py validate
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog.json
+            git commit -m "同步白模视频目录"
+            git push
+          fi
+          exit "$status"
