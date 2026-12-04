@@ -121,6 +121,81 @@
   ],
   "items": [
     {
+      "id": "xhs:6ae9c235000000001a0295bf",
+      "title": "白模1",
+      "originalTitle": "白模1",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae9c235000000001a0295bf",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 19.086803,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-78386cd2138bb106a202bfc79ddc2813f26ef3ec11c7104fbbe9f05dcf952bf8.jpg",
+        "sha256": "78386cd2138bb106a202bfc79ddc2813f26ef3ec11c7104fbbe9f05dcf952bf8",
+        "sizeBytes": 9144
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f6efa66fa0f77019a73ed71b89103bc928116d806aa29a6a1e062b7b6fc8d114.mp4",
+        "sha256": "f6efa66fa0f77019a73ed71b89103bc928116d806aa29a6a1e062b7b6fc8d114",
+        "sizeBytes": 1665191
+      }
+    },
+    {
+      "id": "xhs:6ae9c24f000000001100f997",
+      "title": "白模2",
+      "originalTitle": "白模2",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae9c24f000000001100f997",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 7.151746,
+      "width": 720,
+      "height": 1282,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c970916f4000356d67cb37d4b37950ab1cf67a0dadeacdadad8eebd13ad43b6e.jpg",
+        "sha256": "c970916f4000356d67cb37d4b37950ab1cf67a0dadeacdadad8eebd13ad43b6e",
+        "sizeBytes": 6290
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a5c1b5163f790d26cf8a172e17525c679acf913c8a3bd916ae5bb4fa3249a2f5.mp4",
+        "sha256": "a5c1b5163f790d26cf8a172e17525c679acf913c8a3bd916ae5bb4fa3249a2f5",
+        "sizeBytes": 590145
+      }
+    },
+    {
+      "id": "xhs:6ae9c26b000000001b01df0a",
+      "title": "白模3",
+      "originalTitle": "白模3",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae9c26b000000001b01df0a",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 8.080544,
+      "width": 1282,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-06858c93d6c68cb461c3adc46b002114aec5680a0f76003581ddada1a5a08504.jpg",
+        "sha256": "06858c93d6c68cb461c3adc46b002114aec5680a0f76003581ddada1a5a08504",
+        "sizeBytes": 15182
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e152a7470d0bd3dc62848fff3da4fe9f539f956f766ed338257b7f87a5cfa4e4.mp4",
+        "sha256": "e152a7470d0bd3dc62848fff3da4fe9f539f956f766ed338257b7f87a5cfa4e4",
+        "sizeBytes": 1049741
+      }
+    },
+    {
       "id": "xhs:6ae9c27c000000001a02969b",
       "title": "白模4",
       "originalTitle": "白模4",
@@ -418,6 +493,131 @@
         "assetName": "video-596a3b9add0e109560231cb5ba3cb60b0d9c935032154ada4e98ec1ab3e008aa.mp4",
         "sha256": "596a3b9add0e109560231cb5ba3cb60b0d9c935032154ada4e98ec1ab3e008aa",
         "sizeBytes": 1804291
+      }
+    },
+    {
+      "id": "xhs:6af2a09e000000002a011b87",
+      "title": "神本无相！提示词",
+      "originalTitle": "神本无相！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af2a09e000000002a011b87",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 14.7,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-35c58031d6adefce86aed80530d5a6c610fbad3b73562824f8421896cbee637f.jpg",
+        "sha256": "35c58031d6adefce86aed80530d5a6c610fbad3b73562824f8421896cbee637f",
+        "sizeBytes": 4823
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-212bccb17f1ff99b54f9b5be2ca07d456794f5ad37df3c3e5048667d5a375af3.mp4",
+        "sha256": "212bccb17f1ff99b54f9b5be2ca07d456794f5ad37df3c3e5048667d5a375af3",
+        "sizeBytes": 1407510
+      }
+    },
+    {
+      "id": "xhs:6af32561000000001802cab2",
+      "title": "琦少摇!提示词",
+      "originalTitle": "琦少摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af32561000000001802cab2",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 17.733333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ce1048dffb5266788de046abaa160071217d7922b0a7eeba98a3c8c5ab0b5ea5.jpg",
+        "sha256": "ce1048dffb5266788de046abaa160071217d7922b0a7eeba98a3c8c5ab0b5ea5",
+        "sizeBytes": 7774
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0132ba2d4785df184e720e43ddc1fb2c21a87206b3d30f75cff007dfa700bf94.mp4",
+        "sha256": "0132ba2d4785df184e720e43ddc1fb2c21a87206b3d30f75cff007dfa700bf94",
+        "sizeBytes": 3056211
+      }
+    },
+    {
+      "id": "xhs:6af3ef67000000002a0198a5",
+      "title": "巴西顺拐舞!提示词",
+      "originalTitle": "巴西顺拐舞!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af3ef67000000002a0198a5",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 11.333333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-cd5b0f3888e5ed89b5f8f16a862d45c8e291adf4bc1e4459770f0f620d6bcfa5.jpg",
+        "sha256": "cd5b0f3888e5ed89b5f8f16a862d45c8e291adf4bc1e4459770f0f620d6bcfa5",
+        "sizeBytes": 9296
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5c44351d94fb53c6a787e4a577993dc49628b40bb71995859d883a4b40b4e478.mp4",
+        "sha256": "5c44351d94fb53c6a787e4a577993dc49628b40bb71995859d883a4b40b4e478",
+        "sizeBytes": 1682742
+      }
+    },
+    {
+      "id": "xhs:6af4ac0d0000000018027d2e",
+      "title": "茉莉手势舞!提示词",
+      "originalTitle": "茉莉手势舞!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af4ac0d0000000018027d2e",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [],
+      "durationSeconds": 18.9,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5f6c8e1b3529257cec6bd4495773f8111debd2d5b87d2bc428cf721ea228380a.jpg",
+        "sha256": "5f6c8e1b3529257cec6bd4495773f8111debd2d5b87d2bc428cf721ea228380a",
+        "sizeBytes": 9220
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e8b4d7e31b73658533606e995e60fd369ed686aeccbcc73bd9f669560bb9bc7e.mp4",
+        "sha256": "e8b4d7e31b73658533606e995e60fd369ed686aeccbcc73bd9f669560bb9bc7e",
+        "sizeBytes": 2905132
+      }
+    },
+    {
+      "id": "xhs:6af54228000000001601b59b",
+      "title": "小猫踏步!提示词",
+      "originalTitle": "小猫踏步!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af54228000000001601b59b",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 10.333333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-cc4ef8b839b81bed7d32b8c59e06588c09a72e7d99df9a0462341728c48c25ed.jpg",
+        "sha256": "cc4ef8b839b81bed7d32b8c59e06588c09a72e7d99df9a0462341728c48c25ed",
+        "sizeBytes": 11121
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6d324cf9defb24c9b6645cc14afa72db0e577ed14d1971bee7d676322683b503.mp4",
+        "sha256": "6d324cf9defb24c9b6645cc14afa72db0e577ed14d1971bee7d676322683b503",
+        "sizeBytes": 1498196
       }
     },
     {
