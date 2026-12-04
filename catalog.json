@@ -1,0 +1,63 @@
+{
+  "format": "lingxi-white-model-library",
+  "version": 1,
+  "categories": [
+    {
+      "id": "dance",
+      "label": "舞蹈",
+      "children": [
+        {"id": "trending", "label": "热门舞蹈"},
+        {"id": "hand", "label": "手势舞"},
+        {"id": "duet", "label": "双人舞"}
+      ]
+    },
+    {
+      "id": "everyday",
+      "label": "日常动作",
+      "children": [
+        {"id": "walk", "label": "走路"},
+        {"id": "run", "label": "跑步"},
+        {"id": "sit", "label": "坐下"},
+        {"id": "turn", "label": "转身"},
+        {"id": "pick-up", "label": "拿取物品"}
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "人物表演",
+      "children": [
+        {"id": "dialogue", "label": "对话"},
+        {"id": "reaction", "label": "情绪反应"},
+        {"id": "to-camera", "label": "口播"},
+        {"id": "interaction", "label": "双人互动"}
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "运动与武术",
+      "children": [
+        {"id": "jump", "label": "跳跃"},
+        {"id": "ball", "label": "球类"},
+        {"id": "martial-arts", "label": "武术展示"}
+      ]
+    },
+    {
+      "id": "camera",
+      "label": "运镜参考",
+      "children": [
+        {"id": "dolly", "label": "推拉"},
+        {"id": "orbit", "label": "环绕"},
+        {"id": "tracking", "label": "跟拍"},
+        {"id": "rise-fall", "label": "升降"}
+      ]
+    },
+    {
+      "id": "uncategorized",
+      "label": "待分类",
+      "children": [
+        {"id": "pending", "label": "待分类"}
+      ]
+    }
+  ],
+  "items": []
+}
