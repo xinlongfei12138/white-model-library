@@ -121,6 +121,131 @@
   ],
   "items": [
     {
+      "id": "xhs:6af04059000000001802734f",
+      "title": "白模12",
+      "originalTitle": "白模12",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af04059000000001802734f",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 7.733333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4ee55417ad31538e7757926deec1f50abf2dbfa0aa4c0e939f347bdcd5bf406c.jpg",
+        "sha256": "4ee55417ad31538e7757926deec1f50abf2dbfa0aa4c0e939f347bdcd5bf406c",
+        "sizeBytes": 4457
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-8b367cf9dffee62fc2d851672aee4563920b86072a17bf5e5bcf536aace836a5.mp4",
+        "sha256": "8b367cf9dffee62fc2d851672aee4563920b86072a17bf5e5bcf536aace836a5",
+        "sizeBytes": 480330
+      }
+    },
+    {
+      "id": "xhs:6af2986a0000000024033d32",
+      "title": "白模13",
+      "originalTitle": "白模13",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af2986a0000000024033d32",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 6.919546,
+      "width": 720,
+      "height": 1418,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5e829df3f35ef381104c619bdb390d48b1ee4ef664ef5fcfe59b77cb4c43ccee.jpg",
+        "sha256": "5e829df3f35ef381104c619bdb390d48b1ee4ef664ef5fcfe59b77cb4c43ccee",
+        "sizeBytes": 8630
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-481432218b739e2053772dda7c991021b49f99260daad4b7acfac7cc7c2492d0.mp4",
+        "sha256": "481432218b739e2053772dda7c991021b49f99260daad4b7acfac7cc7c2492d0",
+        "sizeBytes": 872397
+      }
+    },
+    {
+      "id": "xhs:6af2987d000000002b028485",
+      "title": "白模14",
+      "originalTitle": "白模14",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af2987d000000002b028485",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 21.033333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-2ab46a4b6773d1df7b04ed6cab6b5816c7457c00d31451f850e80e661b70c11d.jpg",
+        "sha256": "2ab46a4b6773d1df7b04ed6cab6b5816c7457c00d31451f850e80e661b70c11d",
+        "sizeBytes": 4157
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-35155ea637d8d3469cc8871289687ac5581562054592fd65e432870cffcf076f.mp4",
+        "sha256": "35155ea637d8d3469cc8871289687ac5581562054592fd65e432870cffcf076f",
+        "sizeBytes": 1753172
+      }
+    },
+    {
+      "id": "xhs:6af298ab000000002a0106de",
+      "title": "白模15",
+      "originalTitle": "白模15",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af298ab000000002a0106de",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 12.133333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-b5d6bd49bdc2c7a9ebc73be1a9019dc30f97af5786dbbc1d5f8ba21f1142b3cc.jpg",
+        "sha256": "b5d6bd49bdc2c7a9ebc73be1a9019dc30f97af5786dbbc1d5f8ba21f1142b3cc",
+        "sizeBytes": 7517
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-596a3b9add0e109560231cb5ba3cb60b0d9c935032154ada4e98ec1ab3e008aa.mp4",
+        "sha256": "596a3b9add0e109560231cb5ba3cb60b0d9c935032154ada4e98ec1ab3e008aa",
+        "sizeBytes": 1804291
+      }
+    },
+    {
+      "id": "xhs:6af576fc000000002303dcff",
+      "title": "白模16",
+      "originalTitle": "白模16",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af576fc000000002303dcff",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 15.13941,
+      "width": 720,
+      "height": 1418,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e5569db397a4eb5554d4403c82bd486bb6905c90cd5071d38addc9106cd8d3b6.jpg",
+        "sha256": "e5569db397a4eb5554d4403c82bd486bb6905c90cd5071d38addc9106cd8d3b6",
+        "sizeBytes": 7975
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b562ebc88daafc2f0234f82482e8c981fac18aadc060b24208b6498784b2269f.mp4",
+        "sha256": "b562ebc88daafc2f0234f82482e8c981fac18aadc060b24208b6498784b2269f",
+        "sizeBytes": 2180059
+      }
+    },
+    {
       "id": "xhs:6af57ff8000000002a01834c",
       "title": "白膜舞蹈视频，可拿走直接用",
       "originalTitle": "白膜舞蹈视频，可拿走直接用",
@@ -271,6 +396,56 @@
       }
     },
     {
+      "id": "xhs:6af85303000000002903f496",
+      "title": "控火术",
+      "originalTitle": "控火术",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af85303000000002903f496",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 7.151746,
+      "width": 720,
+      "height": 1284,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c6d28d22fc0cd16a7ebb8d3261451821bb505190796340e615fb8a93beb03718.jpg",
+        "sha256": "c6d28d22fc0cd16a7ebb8d3261451821bb505190796340e615fb8a93beb03718",
+        "sizeBytes": 4576
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-129dc04ba9daa51cae3407f94e805833d84324715f47920617299a1ef33f19e4.mp4",
+        "sha256": "129dc04ba9daa51cae3407f94e805833d84324715f47920617299a1ef33f19e4",
+        "sizeBytes": 592577
+      }
+    },
+    {
+      "id": "xhs:6af85bb3000000002a01931a",
+      "title": "剑来",
+      "originalTitle": "剑来",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af85bb3000000002a01931a",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 10.133333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e9b0850a570fb92fd41ee11e203005cdfceef08bccb73dbebb42f4f4d66aaade.jpg",
+        "sha256": "e9b0850a570fb92fd41ee11e203005cdfceef08bccb73dbebb42f4f4d66aaade",
+        "sizeBytes": 5884
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0414c4598565963d614b2cdbd4c9c0e3a19bf509bee726c8f1c420092c7583cb.mp4",
+        "sha256": "0414c4598565963d614b2cdbd4c9c0e3a19bf509bee726c8f1c420092c7583cb",
+        "sizeBytes": 927851
+      }
+    },
+    {
       "id": "xhs:6af909ff00000000160181a8",
       "title": "mequedo!提示词",
       "originalTitle": "mequedo!提示词",
@@ -318,6 +493,31 @@
         "assetName": "video-148f93819c37aaa466b266ed35932aa988559584540e4c5365b13af37a470184.mp4",
         "sha256": "148f93819c37aaa466b266ed35932aa988559584540e4c5365b13af37a470184",
         "sizeBytes": 1797693
+      }
+    },
+    {
+      "id": "xhs:6afa7733000000002b031db8",
+      "title": "男女专场三人行",
+      "originalTitle": "男女专场三人行",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afa7733000000002b031db8",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 12.633333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d90a9753c7a816b1c245fe5f959749c6676cf64d2771ef2f86c0efe963ef3ab8.jpg",
+        "sha256": "d90a9753c7a816b1c245fe5f959749c6676cf64d2771ef2f86c0efe963ef3ab8",
+        "sizeBytes": 6119
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f5a40e236c6cce69c1bdc93e40781dc66e388d2cba2dfed0d1b1867fd1f02502.mp4",
+        "sha256": "f5a40e236c6cce69c1bdc93e40781dc66e388d2cba2dfed0d1b1867fd1f02502",
+        "sizeBytes": 1817306
       }
     },
     {
