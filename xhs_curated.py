@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent
 NOTE_PATH = re.compile(r"/(?:explore|discovery/item)/([0-9a-f]{24})/?")
 MAX_HTML_BYTES = 5 * 1024 * 1024
 MAX_MEDIA_BYTES = 250 * 1024 * 1024
+INGEST_TIMEOUT_SECONDS = 90
 
 
 class NoteUnavailable(ValueError):
@@ -173,6 +174,7 @@ def main():
                     media_url = candidate["mediaUrl"]
                 else:
                     title, author, media_url = read_note(url, note_id)
+                print(f"第 {index}/{len(candidates)} 条作品 下载视频", flush=True)
                 download_video(media_url, video)
                 if verified_media:
                     with video.open("rb") as stream:
@@ -189,7 +191,11 @@ def main():
                 ]
                 for tag in args.tag:
                     command.append(f"--tag={tag}")
-                completed = subprocess.run(command, check=True, capture_output=True, encoding="utf-8", errors="replace")
+                print(f"第 {index}/{len(candidates)} 条作品 上传并验证附件", flush=True)
+                completed = subprocess.run(
+                    command, check=True, capture_output=True, encoding="utf-8", errors="replace",
+                    timeout=INGEST_TIMEOUT_SECONDS,
+                )
                 seen.add(note_id)
                 try:
                     status = json.loads(completed.stdout).get("status")
@@ -197,7 +203,7 @@ def main():
                     status = None
                 result = {"created": "新增", "updated": "更新", "unchanged": "已存在"}
                 outcome = result.get(status, "已处理") if isinstance(status, str) else "已处理"
-                print(f"第 {index} 条作品 {outcome}")
+                print(f"第 {index} 条作品 {outcome}", flush=True)
             except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as error:
                 # 分享参数和视频地址只用于请求，日志仅记录条目位置和失败类型。
                 if isinstance(error, HTTPError):
@@ -208,9 +214,11 @@ def main():
                     reason = f"连接失败 ({type(error.reason).__name__})"
                 elif isinstance(error, subprocess.CalledProcessError):
                     reason = f"入库命令退出码 {error.returncode}"
+                elif isinstance(error, subprocess.TimeoutExpired):
+                    reason = f"上传验证超过 {INGEST_TIMEOUT_SECONDS} 秒"
                 else:
                     reason = type(error).__name__
-                print(f"第 {index} 条作品同步失败 ({reason})", file=sys.stderr)
+                print(f"第 {index} 条作品同步失败 ({reason})", file=sys.stderr, flush=True)
                 failures += 1
     print(f"白模作品处理成功 {len(seen)} 条，跳过重复 {duplicates} 条，失败 {failures} 条")
     return int(failures > 0)
