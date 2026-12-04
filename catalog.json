@@ -2371,6 +2371,56 @@
       }
     },
     {
+      "id": "xhs:6b0bc6f6000000002a00cb44",
+      "title": "武术独孤九剑-白膜拆解",
+      "originalTitle": "武术独孤九剑-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0bc6f6000000002a00cb44",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 22.616281,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-72f6702c9a4580d9669e132f2e9ce8a9bb5d22bc95e709836fe088210a3ca398.jpg",
+        "sha256": "72f6702c9a4580d9669e132f2e9ce8a9bb5d22bc95e709836fe088210a3ca398",
+        "sizeBytes": 9448
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-44c3b2d033d6898b028a7314586cba2e749daf101d64aad2feaea4de62e21cb4.mp4",
+        "sha256": "44c3b2d033d6898b028a7314586cba2e749daf101d64aad2feaea4de62e21cb4",
+        "sizeBytes": 2532115
+      }
+    },
+    {
+      "id": "xhs:6b0bcd2d00000000230105d5",
+      "title": "武术影之刃零 | 白膜拆解",
+      "originalTitle": "武术影之刃零 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0bcd2d00000000230105d5",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 12.074399,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-279b0c3968eca92294a6621f41c2b3ddc01fd5498e8e03aac4abd7db0b0dee06.jpg",
+        "sha256": "279b0c3968eca92294a6621f41c2b3ddc01fd5498e8e03aac4abd7db0b0dee06",
+        "sizeBytes": 8056
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-3bd099db16ff46806dd35d3cfd7f01ceb66748ae444288d681b68fa534481e21.mp4",
+        "sha256": "3bd099db16ff46806dd35d3cfd7f01ceb66748ae444288d681b68fa534481e21",
+        "sizeBytes": 1666284
+      }
+    },
+    {
       "id": "xhs:6b0bfe9e000000002a0278e8",
       "title": "简单带感~喊姓林的给你拍!",
       "originalTitle": "简单带感~喊姓林的给你拍!",
@@ -2421,6 +2471,31 @@
       }
     },
     {
+      "id": "xhs:6b0d184f000000001803b062",
+      "title": "武术剑舞 | 白膜拆解",
+      "originalTitle": "武术剑舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0d184f000000001803b062",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 18.25093,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ef95fb183a0cdb45e1dac8862e352d9f0cb23627c683d8b53d22bc607b4a79d9.jpg",
+        "sha256": "ef95fb183a0cdb45e1dac8862e352d9f0cb23627c683d8b53d22bc607b4a79d9",
+        "sizeBytes": 5641
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-398d29d1c1496713552d5cd6611505afb2ae8950cd6f9fcd9bc528c3dce1d65f.mp4",
+        "sha256": "398d29d1c1496713552d5cd6611505afb2ae8950cd6f9fcd9bc528c3dce1d65f",
+        "sizeBytes": 1731107
+      }
+    },
+    {
       "id": "xhs:6b0d4160000000002b03aa3b",
       "title": "要抱抱2.0，可直接复刻，生成目标：",
       "originalTitle": "要抱抱2.0，可直接复刻，生成目标：",
@@ -2443,6 +2518,31 @@
         "assetName": "video-e5a7cc273d197d4afcab04f56ffc866c0f5cac68cfd6d78df64862285f571b10.mp4",
         "sha256": "e5a7cc273d197d4afcab04f56ffc866c0f5cac68cfd6d78df64862285f571b10",
         "sizeBytes": 2190402
+      }
+    },
+    {
+      "id": "xhs:6b0d701e000000002a00ce6f",
+      "title": "武术双人打戏 | 白膜拆解",
+      "originalTitle": "武术双人打戏 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0d701e000000002a00ce6f",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 20.038866,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-dc929648f5d29ddd49a8167b291287d328c50af11fb8c4940497d89a1c29d456.jpg",
+        "sha256": "dc929648f5d29ddd49a8167b291287d328c50af11fb8c4940497d89a1c29d456",
+        "sizeBytes": 5956
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-faa80623a9f8e3bb777de148d6eacaca7dd93697e21837b69d57abb1a196a639.mp4",
+        "sha256": "faa80623a9f8e3bb777de148d6eacaca7dd93697e21837b69d57abb1a196a639",
+        "sizeBytes": 3396823
       }
     },
     {
@@ -2521,6 +2621,31 @@
       }
     },
     {
+      "id": "xhs:6b0e97fc00000000290255a2",
+      "title": "李白醉酒舞剑 | 白膜拆解",
+      "originalTitle": "李白醉酒舞剑 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0e97fc00000000290255a2",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 19.922766,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9bb148232ef5f8d962fe89594c6c1b5a7ee399bd1181f67f5f85257721bad219.jpg",
+        "sha256": "9bb148232ef5f8d962fe89594c6c1b5a7ee399bd1181f67f5f85257721bad219",
+        "sizeBytes": 7606
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f8ed88aa567bc4272ecfbd9d2e69e5ff2a10ac85ac289fd86a655af8cb609801.mp4",
+        "sha256": "f8ed88aa567bc4272ecfbd9d2e69e5ff2a10ac85ac289fd86a655af8cb609801",
+        "sizeBytes": 2331500
+      }
+    },
+    {
       "id": "xhs:6b0e9ce40000000026005572",
       "title": "白模舞蹈视频，可拿走直接用，提示词",
       "originalTitle": "白模舞蹈视频，可拿走直接用，提示词",
@@ -2543,6 +2668,56 @@
         "assetName": "video-03a65c4d27514e1187ae968aa02277b924bda395da42473deb84179a36bf26a0.mp4",
         "sha256": "03a65c4d27514e1187ae968aa02277b924bda395da42473deb84179a36bf26a0",
         "sizeBytes": 2366706
+      }
+    },
+    {
+      "id": "xhs:6b0ea9330000000020034bd8",
+      "title": "武术八斩刀 | 白膜拆解",
+      "originalTitle": "武术八斩刀 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0ea9330000000020034bd8",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 11.168821,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-191f57814060badfd9ce9c68e8fe96883b8f2114162f16666c39498027c6616f.jpg",
+        "sha256": "191f57814060badfd9ce9c68e8fe96883b8f2114162f16666c39498027c6616f",
+        "sizeBytes": 5002
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-4463406c839e4e66b6b3eaba50f70e3a7e802048dc0feffa15ebd7297143d487.mp4",
+        "sha256": "4463406c839e4e66b6b3eaba50f70e3a7e802048dc0feffa15ebd7297143d487",
+        "sizeBytes": 1522130
+      }
+    },
+    {
+      "id": "xhs:6b0eacef000000002f02d952",
+      "title": "燕云十六声戏乐 | 白膜拆解",
+      "originalTitle": "燕云十六声戏乐 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0eacef000000002f02d952",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 23.684399,
+      "width": 960,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3c436dd405d134e76f66634ca01c52a2bb21f95c48296273153f1d0efbb0bf77.jpg",
+        "sha256": "3c436dd405d134e76f66634ca01c52a2bb21f95c48296273153f1d0efbb0bf77",
+        "sizeBytes": 5728
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-be69359037d3aba8020c0bbb022f1c4c7a23367ac615242baeee5590f96463d0.mp4",
+        "sha256": "be69359037d3aba8020c0bbb022f1c4c7a23367ac615242baeee5590f96463d0",
+        "sizeBytes": 1945407
       }
     },
     {
@@ -2643,6 +2818,31 @@
         "assetName": "video-68aa3b36c2d8d8afc71dba48883501818448aff01b2168714ad6d83a9680c354.mp4",
         "sha256": "68aa3b36c2d8d8afc71dba48883501818448aff01b2168714ad6d83a9680c354",
         "sizeBytes": 4238292
+      }
+    },
+    {
+      "id": "xhs:6b0fe742000000002900c45b",
+      "title": "传统武术枪术 | 白膜拆解",
+      "originalTitle": "传统武术枪术 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0fe742000000002900c45b",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 22.616281,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-1acafaa6c71d588db5b7275e4bb2040c4d6086fb105b48302db4312634397ac0.jpg",
+        "sha256": "1acafaa6c71d588db5b7275e4bb2040c4d6086fb105b48302db4312634397ac0",
+        "sizeBytes": 5295
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-951124d523f31bd373dcf8ce77fc71aed1d47b419d4967143d9bdeb400e948d4.mp4",
+        "sha256": "951124d523f31bd373dcf8ce77fc71aed1d47b419d4967143d9bdeb400e948d4",
+        "sizeBytes": 2601832
       }
     },
     {
