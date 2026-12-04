@@ -121,6 +121,206 @@
   ],
   "items": [
     {
+      "id": "xhs:6af9e676000000002303f443",
+      "title": "情呀爱呀!手势舞",
+      "originalTitle": "情呀爱呀!手势舞",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af9e676000000002303f443",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [],
+      "durationSeconds": 16.566667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-bc2a73873904e0b41e070baa622b96c094c0b010326dd32ee712996a1b93a698.jpg",
+        "sha256": "bc2a73873904e0b41e070baa622b96c094c0b010326dd32ee712996a1b93a698",
+        "sizeBytes": 8670
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-148f93819c37aaa466b266ed35932aa988559584540e4c5365b13af37a470184.mp4",
+        "sha256": "148f93819c37aaa466b266ed35932aa988559584540e4c5365b13af37a470184",
+        "sizeBytes": 1797693
+      }
+    },
+    {
+      "id": "xhs:6afbd877000000001802772e",
+      "title": "灰色摇提示词",
+      "originalTitle": "灰色摇提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afbd877000000001802772e",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 8.7,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8dead2ce2c214c09bc43c923f2255b62cb6093fe7286f0a7d3c95213c97c380d.jpg",
+        "sha256": "8dead2ce2c214c09bc43c923f2255b62cb6093fe7286f0a7d3c95213c97c380d",
+        "sizeBytes": 9825
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-450b966238c3ab2bce42431fd12d05bcb687441486b0f2c0decaafff493400bb.mp4",
+        "sha256": "450b966238c3ab2bce42431fd12d05bcb687441486b0f2c0decaafff493400bb",
+        "sizeBytes": 1217996
+      }
+    },
+    {
+      "id": "xhs:6afc3d1d000000002b013e85",
+      "title": "慌啥子嘛！提示词",
+      "originalTitle": "慌啥子嘛！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afc3d1d000000002b013e85",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.366667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f94651a416521e2831f1efd957d1540ffca11f5c925efeb2a6251cade3e5bca1.jpg",
+        "sha256": "f94651a416521e2831f1efd957d1540ffca11f5c925efeb2a6251cade3e5bca1",
+        "sizeBytes": 6332
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-778a0e49edc606ba932fdc5865ca5b2959ffdde822f8af9b6c8f32f47467461d.mp4",
+        "sha256": "778a0e49edc606ba932fdc5865ca5b2959ffdde822f8af9b6c8f32f47467461d",
+        "sizeBytes": 1862469
+      }
+    },
+    {
+      "id": "xhs:6afd290e000000002303e7b6",
+      "title": "江琼摇!提示词",
+      "originalTitle": "江琼摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afd290e000000002303e7b6",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 17.466667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-7449b7296422ef5be5c66309f8557e56c44f48ac33a10f4b9734e8a3e0cc0e53.jpg",
+        "sha256": "7449b7296422ef5be5c66309f8557e56c44f48ac33a10f4b9734e8a3e0cc0e53",
+        "sizeBytes": 8255
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5f2d165cff2cd8cfd8b068b5166b366daa9489db4e79084d605aee304efe18be.mp4",
+        "sha256": "5f2d165cff2cd8cfd8b068b5166b366daa9489db4e79084d605aee304efe18be",
+        "sizeBytes": 2949244
+      }
+    },
+    {
+      "id": "xhs:6afd864f000000002b0240ac",
+      "title": "yu季摇！提示词",
+      "originalTitle": "yu季摇！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afd864f000000002b0240ac",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 10.366667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ea68ea71887d276f0b132977da0a30edfe760cc616f907ed62f0eb235aefe0c6.jpg",
+        "sha256": "ea68ea71887d276f0b132977da0a30edfe760cc616f907ed62f0eb235aefe0c6",
+        "sizeBytes": 8264
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-ae24aafe1de3d237ccd7ad858e1156e3c45e4d818fe14a12d35a13814297978a.mp4",
+        "sha256": "ae24aafe1de3d237ccd7ad858e1156e3c45e4d818fe14a12d35a13814297978a",
+        "sizeBytes": 1732783
+      }
+    },
+    {
+      "id": "xhs:6afe7c63000000002c00c745",
+      "title": "覆面江琼摇！提示词",
+      "originalTitle": "覆面江琼摇！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afe7c63000000002c00c745",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 15.966667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-180f13b9f14b0e198214db5d5bdae512ae8260f8ba91aa7b989a4e5fc55a16a7.jpg",
+        "sha256": "180f13b9f14b0e198214db5d5bdae512ae8260f8ba91aa7b989a4e5fc55a16a7",
+        "sizeBytes": 9152
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c4b0792cd4d02cecfd8059a091d4ef93fc58d30616ba88e82913cfd918ac1d58.mp4",
+        "sha256": "c4b0792cd4d02cecfd8059a091d4ef93fc58d30616ba88e82913cfd918ac1d58",
+        "sizeBytes": 3283118
+      }
+    },
+    {
+      "id": "xhs:6afed8f2000000002203baf1",
+      "title": "覆面瓜蛋摇!提示词",
+      "originalTitle": "覆面瓜蛋摇!提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6afed8f2000000002203baf1",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 14.0,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-715322b20de518df2d1e75d1e36a894e6806ee62b1078e56c4cc672a2b9abd91.jpg",
+        "sha256": "715322b20de518df2d1e75d1e36a894e6806ee62b1078e56c4cc672a2b9abd91",
+        "sizeBytes": 8678
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a.mp4",
+        "sha256": "1a5ea25c39f00b26b0dc48cb0940dfd050d77f240db25109e373b926ca682c2a",
+        "sizeBytes": 2878240
+      }
+    },
+    {
+      "id": "xhs:6b013f9700000000160310d3",
+      "title": "你被逮捕了！提示词",
+      "originalTitle": "你被逮捕了！提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b013f9700000000160310d3",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.533333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-240f3a805fcebd19db7cc622054c0950747f4a7b0bdfaf7a0681af085daff608.jpg",
+        "sha256": "240f3a805fcebd19db7cc622054c0950747f4a7b0bdfaf7a0681af085daff608",
+        "sizeBytes": 8269
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-15bec0d3270fdc8e7eae4afb4bf7144b7fa4c2e1314ef80526fae88aa463069b.mp4",
+        "sha256": "15bec0d3270fdc8e7eae4afb4bf7144b7fa4c2e1314ef80526fae88aa463069b",
+        "sizeBytes": 946205
+      }
+    },
+    {
       "id": "xhs:6b01e10c000000002b033582",
       "title": "没脾气摇 提示词",
       "originalTitle": "没脾气摇 提示词",
