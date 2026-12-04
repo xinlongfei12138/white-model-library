@@ -121,6 +121,181 @@
   ],
   "items": [
     {
+      "id": "xhs:6b01e10c000000002b033582",
+      "title": "没脾气摇 提示词",
+      "originalTitle": "没脾气摇 提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b01e10c000000002b033582",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 19.5,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-97ce99651283872cbe061867208c4a830d516b50a58613636fd5733d494d4d75.jpg",
+        "sha256": "97ce99651283872cbe061867208c4a830d516b50a58613636fd5733d494d4d75",
+        "sizeBytes": 9433
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e0e863ce09e82a6bd006eee711bd79680a1c7b892c1987494cf0e3695a0dbd69.mp4",
+        "sha256": "e0e863ce09e82a6bd006eee711bd79680a1c7b892c1987494cf0e3695a0dbd69",
+        "sizeBytes": 3168629
+      }
+    },
+    {
+      "id": "xhs:6b0247a9000000002b01cc89",
+      "title": "Everyday手势舞！",
+      "originalTitle": "Everyday手势舞！",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0247a9000000002b01cc89",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [],
+      "durationSeconds": 10.333333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9b93f100e673a80ecb5f0c6b5ada7f2f3af9ff92415192bff8c787de177b5ad8.jpg",
+        "sha256": "9b93f100e673a80ecb5f0c6b5ada7f2f3af9ff92415192bff8c787de177b5ad8",
+        "sizeBytes": 8158
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b87e6b62e9ce10cc6adfdba91a4a44dd5b54a1167fabdd0182b0b1f37951ae3a.mp4",
+        "sha256": "b87e6b62e9ce10cc6adfdba91a4a44dd5b54a1167fabdd0182b0b1f37951ae3a",
+        "sizeBytes": 1487361
+      }
+    },
+    {
+      "id": "xhs:6b02bc7a000000002303e81b",
+      "title": "单手立关刀!",
+      "originalTitle": "单手立关刀!",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b02bc7a000000002303e81b",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 15.033333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-47b68655defb14b2e3eb9dde1908cb1c2e38ecef9149995b72b6f2db8ead92c2.jpg",
+        "sha256": "47b68655defb14b2e3eb9dde1908cb1c2e38ecef9149995b72b6f2db8ead92c2",
+        "sizeBytes": 5317
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a30acee1f601ac3fbaaeea34820e88640566604199005f9ef7a8b27dceacd468.mp4",
+        "sha256": "a30acee1f601ac3fbaaeea34820e88640566604199005f9ef7a8b27dceacd468",
+        "sizeBytes": 2369231
+      }
+    },
+    {
+      "id": "xhs:6b02df1a000000002903e21c",
+      "title": "枪术!",
+      "originalTitle": "枪术!",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b02df1a000000002903e21c",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 18.517042,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-02ff2d2d6c83aa02515dc9b937a1829b968e0a82131a885a70256c36a826062b.jpg",
+        "sha256": "02ff2d2d6c83aa02515dc9b937a1829b968e0a82131a885a70256c36a826062b",
+        "sizeBytes": 6144
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f1f79782c8a00e26c53eb7c616943666556f009b3ea3b6e54d02a394cc8fd62b.mp4",
+        "sha256": "f1f79782c8a00e26c53eb7c616943666556f009b3ea3b6e54d02a394cc8fd62b",
+        "sizeBytes": 2169478
+      }
+    },
+    {
+      "id": "xhs:6b02f5aa000000002903f0b9",
+      "title": "瓜蛋摇",
+      "originalTitle": "瓜蛋摇",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b02f5aa000000002903f0b9",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.866667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-516378c1388e86e6b42241103da22b16765e8afccbbc1c98c94713422bf3e05a.jpg",
+        "sha256": "516378c1388e86e6b42241103da22b16765e8afccbbc1c98c94713422bf3e05a",
+        "sizeBytes": 6609
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-79820865e9fed4fba80274c4df70cae01f082df8a3487b7701b0350af3b0de7d.mp4",
+        "sha256": "79820865e9fed4fba80274c4df70cae01f082df8a3487b7701b0350af3b0de7d",
+        "sizeBytes": 1878112
+      }
+    },
+    {
+      "id": "xhs:6b03bfa50000000016018cd6",
+      "title": "QQ爱!",
+      "originalTitle": "QQ爱!",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b03bfa50000000016018cd6",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 15.033333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8820aa37b5640f24e92f33e896f6d6d146cca33b297e6f92e5d6d9e786256b72.jpg",
+        "sha256": "8820aa37b5640f24e92f33e896f6d6d146cca33b297e6f92e5d6d9e786256b72",
+        "sizeBytes": 9928
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c1fa0105e1de35363a217400a2950f8b64afc696dc2094d250767d3893d0209b.mp4",
+        "sha256": "c1fa0105e1de35363a217400a2950f8b64afc696dc2094d250767d3893d0209b",
+        "sizeBytes": 2513630
+      }
+    },
+    {
+      "id": "xhs:6b042105000000002b03c903",
+      "title": "Everyday双人版！",
+      "originalTitle": "Everyday双人版！",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b042105000000002b03c903",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 10.1,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ba320aa7a0335b071dc752c5838669c127a69b0f2f92f7d7eb4fab9bb5f6be07.jpg",
+        "sha256": "ba320aa7a0335b071dc752c5838669c127a69b0f2f92f7d7eb4fab9bb5f6be07",
+        "sizeBytes": 10687
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0828f103243cd7dee58e6966cfb63474602406064fcf1e72debbff6428150f02.mp4",
+        "sha256": "0828f103243cd7dee58e6966cfb63474602406064fcf1e72debbff6428150f02",
+        "sizeBytes": 1660670
+      }
+    },
+    {
       "id": "xhs:6b045bfc000000002b029e66",
       "title": "愿人生常驻上上上上上升期！",
       "originalTitle": "愿人生常驻上上上上上升期！",
