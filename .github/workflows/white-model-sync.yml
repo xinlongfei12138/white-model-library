@@ -1,6 +1,11 @@
 name: 白模库同步
 on:
   workflow_dispatch:
+    inputs:
+      verify_release:
+        description: 用合成样片验证 Release 上传、读取和去重
+        type: boolean
+        default: false
   schedule:
     - cron: '17 */3 * * *'
 permissions:
@@ -17,12 +22,24 @@ jobs:
       - name: 校验并同步供稿
         env:
           GH_TOKEN: ${{ github.token }}
+          VERIFY_RELEASE: ${{ inputs.verify_release }}
         run: |
           python3 catalog.py validate
           python3 -m unittest discover -v
-          if python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; then
+          if [ "$VERIFY_RELEASE" = true ] || python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; then
             sudo apt-get update -qq
             sudo apt-get install -y -qq ffmpeg
+          fi
+          if [ "$VERIFY_RELEASE" = true ]; then
+            cp catalog.json "$RUNNER_TEMP/smoke-catalog.json"
+            ffmpeg -v error -f lavfi -i testsrc2=s=192x288:d=1:r=24 -c:v libx264 -movflags +faststart "$RUNNER_TEMP/smoke.mp4"
+            args=(--input "$RUNNER_TEMP/smoke.mp4" --id fixture:release-smoke --title "白模库流程测试" --creator "灵犀测试" --catalog "$RUNNER_TEMP/smoke-catalog.json" --release-tag smoke-test --repo "$GITHUB_REPOSITORY")
+            python3 ingest.py "${args[@]}"
+            python3 ingest.py "${args[@]}"
+            asset="$(python3 -c 'import json,sys; items=[i for i in json.load(open(sys.argv[1]))["items"] if i["id"]=="fixture:release-smoke"]; assert len(items)==1; print(items[0]["video"]["assetName"])' "$RUNNER_TEMP/smoke-catalog.json")"
+            gh release download smoke-test --repo "$GITHUB_REPOSITORY" --pattern "$asset" --output "$RUNNER_TEMP/downloaded.mp4"
+            cmp "$RUNNER_TEMP/smoke.mp4" "$RUNNER_TEMP/downloaded.mp4"
+            ffprobe -v error -select_streams v:0 -show_entries stream=width,height "$RUNNER_TEMP/downloaded.mp4"
           fi
           status=0
           python3 sync.py --repo "$GITHUB_REPOSITORY" || status=$?
