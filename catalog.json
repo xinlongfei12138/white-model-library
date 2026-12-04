@@ -2071,6 +2071,81 @@
       }
     },
     {
+      "id": "xhs:6b08095f000000002a00d43a",
+      "title": "《宝船》敦煌舞-白膜拆解",
+      "originalTitle": "《宝船》敦煌舞-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b08095f000000002a00d43a",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 23.870159,
+      "width": 960,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ba5f12f2e485124f478f22b0a8bc0408845b9110827cccad9dbb682734b47a14.jpg",
+        "sha256": "ba5f12f2e485124f478f22b0a8bc0408845b9110827cccad9dbb682734b47a14",
+        "sizeBytes": 8330
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-716177dcba0684c99d141a48c66392c029f21d7519fbfb4dd45a10d9d709e3e1.mp4",
+        "sha256": "716177dcba0684c99d141a48c66392c029f21d7519fbfb4dd45a10d9d709e3e1",
+        "sizeBytes": 1848967
+      }
+    },
+    {
+      "id": "xhs:6b0809cc00000000180266ce",
+      "title": "🔥舞蹈白膜素材 | 覆面系02",
+      "originalTitle": "🔥舞蹈白膜素材 | 覆面系02",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0809cc00000000180266ce",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 12.051179,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-cec0dddf4619e0ee586ff9b0ffb1f1a0b39405079ae485372223e2fb07bdaf25.jpg",
+        "sha256": "cec0dddf4619e0ee586ff9b0ffb1f1a0b39405079ae485372223e2fb07bdaf25",
+        "sizeBytes": 10329
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-040df15df1d04685af6173aea3442f08a4ca831fc6b78b5d0270f90e1ed817b7.mp4",
+        "sha256": "040df15df1d04685af6173aea3442f08a4ca831fc6b78b5d0270f90e1ed817b7",
+        "sizeBytes": 1730646
+      }
+    },
+    {
+      "id": "xhs:6b080d41000000001603df63",
+      "title": "热🔥舞蹈白膜素材 | 覆面系01",
+      "originalTitle": "热🔥舞蹈白膜素材 | 覆面系01",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b080d41000000001603df63",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 11.075918,
+      "width": 480,
+      "height": 854,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c973511d33bd9412665a3af6b6fc0718bc89c6d03ea662fe1089c950baee7f92.jpg",
+        "sha256": "c973511d33bd9412665a3af6b6fc0718bc89c6d03ea662fe1089c950baee7f92",
+        "sizeBytes": 7832
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e82a8489ca2e6cf6c2fc37fec6a5f2f28a4a0695eca4eac5e64f7f3fedd5f3e2.mp4",
+        "sha256": "e82a8489ca2e6cf6c2fc37fec6a5f2f28a4a0695eca4eac5e64f7f3fedd5f3e2",
+        "sizeBytes": 1053448
+      }
+    },
+    {
       "id": "xhs:6b0815d90000000018024ff4",
       "title": "呆喵摇!",
       "originalTitle": "呆喵摇!",
@@ -2121,6 +2196,31 @@
       }
     },
     {
+      "id": "xhs:6b0923f2000000001f016ae3",
+      "title": "《无情画》古典舞白膜拆解",
+      "originalTitle": "《无情画》古典舞白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0923f2000000001f016ae3",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 19.737007,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-0caee19dc4a2a8ca384a47d70a56e2cee4c938309c5a141bef048dc28c8f5550.jpg",
+        "sha256": "0caee19dc4a2a8ca384a47d70a56e2cee4c938309c5a141bef048dc28c8f5550",
+        "sizeBytes": 8401
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-75160af308c1a1e33dd182ac19a2b60624994996db99b86945535a9241a0b7e3.mp4",
+        "sha256": "75160af308c1a1e33dd182ac19a2b60624994996db99b86945535a9241a0b7e3",
+        "sizeBytes": 1999591
+      }
+    },
+    {
       "id": "xhs:6b0950aa000000002b026933",
       "title": "一秒钟的瞬间就已注定!",
       "originalTitle": "一秒钟的瞬间就已注定!",
@@ -2168,6 +2268,31 @@
         "assetName": "video-eb2103165b10146b09e996f6651aa25c1cf9a7cab1860d1ffb16ff55534720c1.mp4",
         "sha256": "eb2103165b10146b09e996f6651aa25c1cf9a7cab1860d1ffb16ff55534720c1",
         "sizeBytes": 1146133
+      }
+    },
+    {
+      "id": "xhs:6b097213000000002b01a650",
+      "title": "双人弦月剑法-白膜拆解",
+      "originalTitle": "双人弦月剑法-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b097213000000002b01a650",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 13.072834,
+      "width": 854,
+      "height": 480,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f52fcde9e2bc9a0abd80b3bc09de984d0a6e38d92e0ce3fb2232eafc8e0b52bf.jpg",
+        "sha256": "f52fcde9e2bc9a0abd80b3bc09de984d0a6e38d92e0ce3fb2232eafc8e0b52bf",
+        "sizeBytes": 7085
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f9b54370d47903375637c06ec28655d5ed57358bc28d66ae34d01b5e8249dd4e.mp4",
+        "sha256": "f9b54370d47903375637c06ec28655d5ed57358bc28d66ae34d01b5e8249dd4e",
+        "sizeBytes": 1193847
       }
     },
     {
@@ -2243,6 +2368,56 @@
         "assetName": "video-a6379c1779ad23cf3b205f872904f46f3ce4eb61d938f07582888eccf4477483.mp4",
         "sha256": "a6379c1779ad23cf3b205f872904f46f3ce4eb61d938f07582888eccf4477483",
         "sizeBytes": 2962833
+      }
+    },
+    {
+      "id": "xhs:6b0a547c000000001803a22a",
+      "title": "峨眉派剑法-白膜拆解",
+      "originalTitle": "峨眉派剑法-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a547c000000001803a22a",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 22.082222,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3974bae18a4eb5784d6a9038235bb3b7cfdfd1a56c1bee6169a8de06cddfce58.jpg",
+        "sha256": "3974bae18a4eb5784d6a9038235bb3b7cfdfd1a56c1bee6169a8de06cddfce58",
+        "sizeBytes": 5747
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5aa429dac19e7f37214efa790373239fa501f9e39106c5c022b05c688f541335.mp4",
+        "sha256": "5aa429dac19e7f37214efa790373239fa501f9e39106c5c022b05c688f541335",
+        "sizeBytes": 2191774
+      }
+    },
+    {
+      "id": "xhs:6b0a56e0000000002501c51f",
+      "title": "武术双手刀-白膜拆解",
+      "originalTitle": "武术双手刀-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a56e0000000002501c51f",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 18.738549,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-48be05ab2a40a9b0093d55d9f4b52e522b4a4ea6c673c7d7eea4513ed2dccfda.jpg",
+        "sha256": "48be05ab2a40a9b0093d55d9f4b52e522b4a4ea6c673c7d7eea4513ed2dccfda",
+        "sizeBytes": 5838
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f5d0181796b42a115dc6d96b8764c68c2da0cf03b99d47d7e0c05612d7f0630b.mp4",
+        "sha256": "f5d0181796b42a115dc6d96b8764c68c2da0cf03b99d47d7e0c05612d7f0630b",
+        "sizeBytes": 2447771
       }
     },
     {
@@ -2368,6 +2543,31 @@
         "assetName": "video-1820e19086f278feb999dd78ca2d57d82103e40724e0502f2f5069a773284275.mp4",
         "sha256": "1820e19086f278feb999dd78ca2d57d82103e40724e0502f2f5069a773284275",
         "sizeBytes": 2444248
+      }
+    },
+    {
+      "id": "xhs:6b0ac0cb000000002501c062",
+      "title": "武术峨眉刺-白膜拆解",
+      "originalTitle": "武术峨眉刺-白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0ac0cb000000002501c062",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 19.853107,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-64671f2c6d8ae023006d49d31acf69bffbf5601f60b72a469247ff50e49f7b2f.jpg",
+        "sha256": "64671f2c6d8ae023006d49d31acf69bffbf5601f60b72a469247ff50e49f7b2f",
+        "sizeBytes": 7356
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-ade0d7b4efe68e2ba9a36bfefabf513e791b222bd8f7324a14a878730f0d6f83.mp4",
+        "sha256": "ade0d7b4efe68e2ba9a36bfefabf513e791b222bd8f7324a14a878730f0d6f83",
+        "sizeBytes": 2212152
       }
     },
     {
