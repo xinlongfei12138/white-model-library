@@ -2671,6 +2671,31 @@
       }
     },
     {
+      "id": "xhs:6b0ff46f000000003400a1da",
+      "title": "醉酒舞剑 | 白膜拆解",
+      "originalTitle": "醉酒舞剑 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0ff46f000000003400a1da",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 23.1039,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-aed9b699bb179299f0c6531864143681005b3bdd9cf4ea208418a5c5aa3ce0fd.jpg",
+        "sha256": "aed9b699bb179299f0c6531864143681005b3bdd9cf4ea208418a5c5aa3ce0fd",
+        "sizeBytes": 6547
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-71f9485174319a0da5b4d11f1c32fda9466f65b67a5d0e423e095a533f932ba3.mp4",
+        "sha256": "71f9485174319a0da5b4d11f1c32fda9466f65b67a5d0e423e095a533f932ba3",
+        "sizeBytes": 2496417
+      }
+    },
+    {
       "id": "xhs:6b1011da00000000340083da",
       "title": "今天更个巨巨巨巨巨巨巨简单的手势舞!",
       "originalTitle": "今天更个巨巨巨巨巨巨巨简单的手势舞!",
@@ -2693,6 +2718,181 @@
         "assetName": "video-7c603668d54cd8ab2cca8c1468489dbccf5ac1bf5752d990df030d6e3965ee4a.mp4",
         "sha256": "7c603668d54cd8ab2cca8c1468489dbccf5ac1bf5752d990df030d6e3965ee4a",
         "sizeBytes": 423278
+      }
+    },
+    {
+      "id": "xhs:6b10135f0000000029027841",
+      "title": "冬天来个烫脚舞 | 白膜拆解",
+      "originalTitle": "冬天来个烫脚舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b10135f0000000029027841",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 19.620907,
+      "width": 720,
+      "height": 960,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-1179b2cd6282cb3eb2c953fda5294992a22ad250c895f4573ff3be8ad8347505.jpg",
+        "sha256": "1179b2cd6282cb3eb2c953fda5294992a22ad250c895f4573ff3be8ad8347505",
+        "sizeBytes": 19152
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-2857314e44d067910d4d6291b0f2e2455aec8b3153f737427cb3f0c75b6f6468.mp4",
+        "sha256": "2857314e44d067910d4d6291b0f2e2455aec8b3153f737427cb3f0c75b6f6468",
+        "sizeBytes": 3883266
+      }
+    },
+    {
+      "id": "xhs:6b1017a7000000002003cbb7",
+      "title": "瓜蛋摇看你们发挥了 | 白膜拆解",
+      "originalTitle": "瓜蛋摇看你们发挥了 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1017a7000000002003cbb7",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 17.066689,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-754fb8e7ceae415ad81504ea413364e53ad6ced79822b799bfb632ad5a4c205f.jpg",
+        "sha256": "754fb8e7ceae415ad81504ea413364e53ad6ced79822b799bfb632ad5a4c205f",
+        "sizeBytes": 7135
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f3e1f5b7a32ad794c4258be702e832ae035c1d377c3498798e808be120a35fef.mp4",
+        "sha256": "f3e1f5b7a32ad794c4258be702e832ae035c1d377c3498798e808be120a35fef",
+        "sizeBytes": 1866964
+      }
+    },
+    {
+      "id": "xhs:6b10198b000000002c03469d",
+      "title": "舞蹈惊鸿一面 | 白膜拆解",
+      "originalTitle": "舞蹈惊鸿一面 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b10198b000000002c03469d",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 18.576009,
+      "width": 854,
+      "height": 480,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3249b34f03677eadc47fd5596978b4cf7394d6ab214d28c02682bb6353aa5f40.jpg",
+        "sha256": "3249b34f03677eadc47fd5596978b4cf7394d6ab214d28c02682bb6353aa5f40",
+        "sizeBytes": 5549
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-84442855bbfd81675bf9809c40d71d50dabf83bc2b1a84361fc8517b0a694e5d.mp4",
+        "sha256": "84442855bbfd81675bf9809c40d71d50dabf83bc2b1a84361fc8517b0a694e5d",
+        "sizeBytes": 980581
+      }
+    },
+    {
+      "id": "xhs:6b101b05000000002803cff1",
+      "title": "武术双人剑术 | 白膜拆解",
+      "originalTitle": "武术双人剑术 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b101b05000000002803cff1",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 19.620907,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8592059a5af50ce632e19e97ccf245ab0a6104b124d24e650ceb1436639dd9a8.jpg",
+        "sha256": "8592059a5af50ce632e19e97ccf245ab0a6104b124d24e650ceb1436639dd9a8",
+        "sizeBytes": 8563
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f510400b4791f91025c4cc7fc11a01fd674a0931a8bd51c56bd912802e1ce12e.mp4",
+        "sha256": "f510400b4791f91025c4cc7fc11a01fd674a0931a8bd51c56bd912802e1ce12e",
+        "sizeBytes": 2767534
+      }
+    },
+    {
+      "id": "xhs:6b101c64000000002100cd26",
+      "title": "长枪所向横扫八方 | 白膜拆解",
+      "originalTitle": "长枪所向横扫八方 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b101c64000000002100cd26",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 19.202948,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-37d8d4f7271c0a051405abd9d2b2ff556603c56a3cac55f5d7213d67c35f8f18.jpg",
+        "sha256": "37d8d4f7271c0a051405abd9d2b2ff556603c56a3cac55f5d7213d67c35f8f18",
+        "sizeBytes": 6408
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e320a1ce9944ed3be72f5177d17cbb90091e5c6cb986fbf69a08a87adc6f2bf3.mp4",
+        "sha256": "e320a1ce9944ed3be72f5177d17cbb90091e5c6cb986fbf69a08a87adc6f2bf3",
+        "sizeBytes": 2146181
+      }
+    },
+    {
+      "id": "xhs:6b101dbe0000000020034239",
+      "title": "这剑术太帅了 | 白膜拆解",
+      "originalTitle": "这剑术太帅了 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b101dbe0000000020034239",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 22.384082,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a5ad19dfd61708d38145be20de87c062910e1dac1e5f3528db2e9b29c2d1790e.jpg",
+        "sha256": "a5ad19dfd61708d38145be20de87c062910e1dac1e5f3528db2e9b29c2d1790e",
+        "sizeBytes": 4366
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5794075b5cab82f62fc6c195f24f3a6fa7f2c411c2d64add62ba19beb3552241.mp4",
+        "sha256": "5794075b5cab82f62fc6c195f24f3a6fa7f2c411c2d64add62ba19beb3552241",
+        "sizeBytes": 1993034
+      }
+    },
+    {
+      "id": "xhs:6b102209000000002003cbc4",
+      "title": "神女令舞蹈 | 白膜拆解",
+      "originalTitle": "神女令舞蹈 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b102209000000002003cbc4",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 18.808209,
+      "width": 854,
+      "height": 480,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-807bb489dc7b6b11dac9ccc5ee54e1845739e3a79b41d53341acdb0b4033c4b5.jpg",
+        "sha256": "807bb489dc7b6b11dac9ccc5ee54e1845739e3a79b41d53341acdb0b4033c4b5",
+        "sizeBytes": 5304
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-40022816c456be90f457e174a9787618bc7adf2c41e9c575607aba0320092691.mp4",
+        "sha256": "40022816c456be90f457e174a9787618bc7adf2c41e9c575607aba0320092691",
+        "sizeBytes": 1078197
       }
     },
     {
