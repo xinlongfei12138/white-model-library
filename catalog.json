@@ -121,6 +121,31 @@
   ],
   "items": [
     {
+      "id": "xhs:6af57ff8000000002a01834c",
+      "title": "白膜舞蹈视频，可拿走直接用",
+      "originalTitle": "白膜舞蹈视频，可拿走直接用",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af57ff8000000002a01834c",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 19.110068,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-21d1f217f07b276ac4dc3574ea330c56a8c48babe6bbb3f6cf9bd77ae86ae754.jpg",
+        "sha256": "21d1f217f07b276ac4dc3574ea330c56a8c48babe6bbb3f6cf9bd77ae86ae754",
+        "sizeBytes": 7877
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-2a11de772af8c7130995f85f59327c1f18f6199706c246d65e5ee157f7eb9e4d.mp4",
+        "sha256": "2a11de772af8c7130995f85f59327c1f18f6199706c246d65e5ee157f7eb9e4d",
+        "sizeBytes": 1908321
+      }
+    },
+    {
       "id": "xhs:6af5d9b4000000002c00d743",
       "title": "一颗番茄出没！提示词",
       "originalTitle": "一颗番茄出没！提示词",
@@ -168,6 +193,31 @@
         "assetName": "video-7903065199386309fa48d3482a898e4554b760185aa491b0f74ce9656cb36080.mp4",
         "sha256": "7903065199386309fa48d3482a898e4554b760185aa491b0f74ce9656cb36080",
         "sizeBytes": 2352631
+      }
+    },
+    {
+      "id": "xhs:6af6dbd6000000002b027c39",
+      "title": "最近很火的进阶转场-纵火术模板提示词：",
+      "originalTitle": "最近很火的进阶转场-纵火术模板提示词：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6af6dbd6000000002b027c39",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.150227,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-460dcd9beb7ae8e06ef400e8eeccd600381c350679715bf893876554c89f1274.jpg",
+        "sha256": "460dcd9beb7ae8e06ef400e8eeccd600381c350679715bf893876554c89f1274",
+        "sizeBytes": 10211
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5647b132296f612e00712ee7d58d246ed9f44a92db05950dc25c651262467d20.mp4",
+        "sha256": "5647b132296f612e00712ee7d58d246ed9f44a92db05950dc25c651262467d20",
+        "sizeBytes": 1743757
       }
     },
     {
@@ -996,6 +1046,56 @@
       }
     },
     {
+      "id": "xhs:6b0a2c070000000024032e86",
+      "title": "玫瑰大盗转场",
+      "originalTitle": "玫瑰大盗转场",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a2c070000000024032e86",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.333333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-7df946cde9762c8a5254302dfc0f0a8bb008b87cd9637ecafb23fa4d3afc0c8a.jpg",
+        "sha256": "7df946cde9762c8a5254302dfc0f0a8bb008b87cd9637ecafb23fa4d3afc0c8a",
+        "sizeBytes": 5730
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-21a87a5369e451cfa5cf1d55937dc8ff74435881189f57a9ea4f0c314d893bf7.mp4",
+        "sha256": "21a87a5369e451cfa5cf1d55937dc8ff74435881189f57a9ea4f0c314d893bf7",
+        "sizeBytes": 892556
+      }
+    },
+    {
+      "id": "xhs:6b0a2c31000000002b0120a3",
+      "title": "婚纱转场",
+      "originalTitle": "婚纱转场",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a2c31000000002b0120a3",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 7.033333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9ae5e0f783340e321a3ed96fe529f52c3059f9a16a9c8a6de258929edf42f86c.jpg",
+        "sha256": "9ae5e0f783340e321a3ed96fe529f52c3059f9a16a9c8a6de258929edf42f86c",
+        "sizeBytes": 6122
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c3cf20ae3e1280bf33caaae2f05421a93c2b039aeb972401579b76b6a779a810.mp4",
+        "sha256": "c3cf20ae3e1280bf33caaae2f05421a93c2b039aeb972401579b76b6a779a810",
+        "sizeBytes": 1039126
+      }
+    },
+    {
       "id": "xhs:6b0a3149000000002b03e79a",
       "title": "时代在进步，少年追少妇!",
       "originalTitle": "时代在进步，少年追少妇!",
@@ -1018,6 +1118,81 @@
         "assetName": "video-a6379c1779ad23cf3b205f872904f46f3ce4eb61d938f07582888eccf4477483.mp4",
         "sha256": "a6379c1779ad23cf3b205f872904f46f3ce4eb61d938f07582888eccf4477483",
         "sizeBytes": 2962833
+      }
+    },
+    {
+      "id": "xhs:6b0a5991000000002a013ca5",
+      "title": "小猫双人舞",
+      "originalTitle": "小猫双人舞",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a5991000000002a013ca5",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 10.14712,
+      "width": 576,
+      "height": 1024,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4848f6b2541468724e75a39f8b39a53f361a1fb87814d800f210438bf0463b51.jpg",
+        "sha256": "4848f6b2541468724e75a39f8b39a53f361a1fb87814d800f210438bf0463b51",
+        "sizeBytes": 15081
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b7ab524cc21cb9ebee139050f13c6d61f282738440fb7eb3709560d581e97ea6.mp4",
+        "sha256": "b7ab524cc21cb9ebee139050f13c6d61f282738440fb7eb3709560d581e97ea6",
+        "sizeBytes": 1239481
+      }
+    },
+    {
+      "id": "xhs:6b0a59ab000000002a01aa2a",
+      "title": "电扇变装",
+      "originalTitle": "电扇变装",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a59ab000000002a01aa2a",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 15.166667,
+      "width": 720,
+      "height": 1254,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-84e6a6a8b6cae89b1893b58ba71197fdfba6e85683fa9cf96f81926536492baa.jpg",
+        "sha256": "84e6a6a8b6cae89b1893b58ba71197fdfba6e85683fa9cf96f81926536492baa",
+        "sizeBytes": 13080
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-3bfedc88ba16932059d549850687b41e0d8877584900371cf91ff0b7a82686c0.mp4",
+        "sha256": "3bfedc88ba16932059d549850687b41e0d8877584900371cf91ff0b7a82686c0",
+        "sizeBytes": 1719745
+      }
+    },
+    {
+      "id": "xhs:6b0a5a0f000000002a0395d1",
+      "title": "Trouble Marker",
+      "originalTitle": "Trouble Marker",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0a5a0f000000002a0395d1",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 15.1,
+      "width": 576,
+      "height": 1024,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-1e72b31526329d0bfeb72a8e0083a4f04e1c726ec4a2eb1aa0837a0feeecb906.jpg",
+        "sha256": "1e72b31526329d0bfeb72a8e0083a4f04e1c726ec4a2eb1aa0837a0feeecb906",
+        "sizeBytes": 12274
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-d6c4296e8b442b5e6ba49c8d10bbb169f675c1ea06ee6f2c76bce6645e84e6e0.mp4",
+        "sha256": "d6c4296e8b442b5e6ba49c8d10bbb169f675c1ea06ee6f2c76bce6645e84e6e0",
+        "sizeBytes": 2126567
       }
     },
     {
@@ -1168,6 +1343,31 @@
         "assetName": "video-6ce84cb61d5b183940b099d92f69e2f718b240063db29d45ec85fa258f46a096.mp4",
         "sha256": "6ce84cb61d5b183940b099d92f69e2f718b240063db29d45ec85fa258f46a096",
         "sizeBytes": 4019847
+      }
+    },
+    {
+      "id": "xhs:6b0e1f30000000002c03240e",
+      "title": "倒影转场",
+      "originalTitle": "倒影转场",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0e1f30000000002c03240e",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 8.233333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-aa625e9a7d7e431541ff27f35ae66b4dd5048e4417923b11c9ae4c0b64209ac1.jpg",
+        "sha256": "aa625e9a7d7e431541ff27f35ae66b4dd5048e4417923b11c9ae4c0b64209ac1",
+        "sizeBytes": 10633
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-4ea00dc2352eea5e3b309c79dc92bfa4f97e2cfeb43bd6992ceab86cbc2fe1b0.mp4",
+        "sha256": "4ea00dc2352eea5e3b309c79dc92bfa4f97e2cfeb43bd6992ceab86cbc2fe1b0",
+        "sizeBytes": 1313238
       }
     },
     {
