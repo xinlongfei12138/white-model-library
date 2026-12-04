@@ -6,6 +6,10 @@ on:
         description: 已确认的白模作品完整链接，每行一条
         type: string
         required: false
+      verified_media:
+        description: 已核验的白模视频来源和 SHA-256
+        type: string
+        required: false
       classification:
         description: 目录分类 ID，例如 dance/trending
         type: string
@@ -32,11 +36,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VERIFY_RELEASE: ${{ inputs.verify_release }}
           WHITE_NOTE_URLS: ${{ inputs.white_note_urls }}
+          WHITE_VERIFIED_MEDIA: ${{ inputs.verified_media }}
           WHITE_CLASSIFICATION: ${{ inputs.classification }}
         run: |
           python3 catalog.py validate
           python3 -m unittest discover -v
-          if { [ "$VERIFY_RELEASE" = true ] || [ -n "$WHITE_NOTE_URLS" ] || python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; } && ! command -v ffmpeg >/dev/null; then
+          if { [ "$VERIFY_RELEASE" = true ] || [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ] || python3 -c 'import json,sys; sys.exit(not json.load(open("sources.json"))["feeds"])'; } && ! command -v ffmpeg >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y -qq ffmpeg
           fi
@@ -52,7 +57,7 @@ jobs:
             ffprobe -v error -select_streams v:0 -show_entries stream=width,height "$RUNNER_TEMP/downloaded.mp4"
           fi
           status=0
-          if [ -n "$WHITE_NOTE_URLS" ]; then
+          if [ -n "$WHITE_NOTE_URLS$WHITE_VERIFIED_MEDIA" ]; then
             python3 xhs_curated.py --repo "$GITHUB_REPOSITORY" --category "${WHITE_CLASSIFICATION%%/*}" --subcategory "${WHITE_CLASSIFICATION#*/}" || status=$?
           fi
           python3 sync.py --repo "$GITHUB_REPOSITORY" || status=$?
