@@ -1,4 +1,4 @@
-"""入库人工确认过的白模作品，作品链接从 WHITE_NOTE_URLS 逐行读取。"""
+"""入库人工确认过的白模作品，接收作品链接或已核验的视频信息。"""
 
 import argparse
 import hashlib
@@ -113,6 +113,21 @@ def download_video(url, target):
         raise NoteUnavailable("视频为空")
 
 
+def verified_item_fields(candidate):
+    if not isinstance(candidate, dict):
+        raise NoteUnavailable("核验视频条目须为 JSON 对象")
+    required = ("sourceUrl", "title", "creator", "mediaUrl", "sha256")
+    for field in required:
+        value = candidate.get(field)
+        if not isinstance(value, str) or not value.strip():
+            raise NoteUnavailable(f"缺少有效的 {field} 字段")
+    if not re.fullmatch(r"[0-9a-f]{64}", candidate["sha256"]):
+        raise NoteUnavailable("SHA-256 须为 64 位小写十六进制")
+    for field in ("category", "subcategory"):
+        if field in candidate and (not isinstance(candidate[field], str) or not candidate[field].strip()):
+            raise NoteUnavailable(f"{field} 须为非空字符串")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", required=True, metavar="OWNER/REPO")
@@ -122,24 +137,35 @@ def main():
     parser.add_argument("--tag", action="append", default=[])
     args = parser.parse_args()
 
-    urls = os.environ.get("WHITE_NOTE_URLS", "").splitlines()
+    urls = os.environ.get("WHITE_NOTE_URLS", "").strip().splitlines()
     verified_media = os.environ.get("WHITE_VERIFIED_MEDIA", "").strip()
     if verified_media:
-        candidate = json.loads(verified_media)
-        if urls or not isinstance(candidate, dict):
+        if urls:
             parser.error("核验过的视频与作品链接须分别运行")
-        urls = [candidate["sourceUrl"]]
+        try:
+            candidates = json.loads(verified_media)
+        except json.JSONDecodeError:
+            parser.error("核验视频信息须为有效 JSON")
+        if isinstance(candidates, dict):
+            candidates = [candidates]
+        if not isinstance(candidates, list):
+            parser.error("核验视频信息须为 JSON 对象或数组")
+    else:
+        candidates = [{"sourceUrl": url} for url in urls if url.strip()]
+
     seen = set()
     failures = 0
+    duplicates = 0
     with tempfile.TemporaryDirectory(prefix="white-model-curated-") as directory:
         video = Path(directory) / "source.mp4"
-        for index, raw_url in enumerate(urls, start=1):
-            url = raw_url.strip()
-            if not url:
-                continue
+        for index, candidate in enumerate(candidates, start=1):
             try:
+                if verified_media:
+                    verified_item_fields(candidate)
+                url = candidate["sourceUrl"].strip()
                 note_id = note_id_from_url(url)
                 if note_id in seen:
+                    duplicates += 1
                     continue
                 if verified_media:
                     title = candidate["title"]
@@ -155,15 +181,23 @@ def main():
                         raise NoteUnavailable("视频与本地核验样片的 SHA-256 不一致")
                 command = [
                     sys.executable, str(ROOT / "ingest.py"), "--input", str(video),
-                    "--id", f"xhs:{note_id}", "--title", title, "--creator", author,
+                    "--id", f"xhs:{note_id}", f"--title={title}", f"--creator={author}",
                     "--source-url", f"https://www.xiaohongshu.com/explore/{note_id}",
                     "--repo", args.repo, "--catalog", str(args.catalog),
-                    "--category", args.category, "--subcategory", args.subcategory,
+                    f"--category={candidate.get('category', args.category)}",
+                    f"--subcategory={candidate.get('subcategory', args.subcategory)}",
                 ]
                 for tag in args.tag:
-                    command.extend(("--tag", tag))
-                subprocess.run(command, check=True)
+                    command.append(f"--tag={tag}")
+                completed = subprocess.run(command, check=True, capture_output=True, encoding="utf-8", errors="replace")
                 seen.add(note_id)
+                try:
+                    status = json.loads(completed.stdout).get("status")
+                except (ValueError, AttributeError):
+                    status = None
+                result = {"created": "新增", "updated": "更新", "unchanged": "已存在"}
+                outcome = result.get(status, "已处理") if isinstance(status, str) else "已处理"
+                print(f"第 {index} 条作品 {outcome}")
             except (OSError, ValueError, KeyError, TypeError, subprocess.SubprocessError) as error:
                 # 分享参数和视频地址只用于请求，日志仅记录条目位置和失败类型。
                 if isinstance(error, HTTPError):
@@ -172,11 +206,13 @@ def main():
                     reason = str(error)
                 elif isinstance(error, URLError):
                     reason = f"连接失败 ({type(error.reason).__name__})"
+                elif isinstance(error, subprocess.CalledProcessError):
+                    reason = f"入库命令退出码 {error.returncode}"
                 else:
                     reason = type(error).__name__
                 print(f"第 {index} 条作品同步失败 ({reason})", file=sys.stderr)
                 failures += 1
-    print(f"白模作品入库 {len(seen)} 条，失败 {failures} 条")
+    print(f"白模作品处理成功 {len(seen)} 条，跳过重复 {duplicates} 条，失败 {failures} 条")
     return int(failures > 0)
 
 
