@@ -1,5 +1,9 @@
 name: 白模库同步
 on:
+  push:
+    branches: [main]
+    paths:
+      - .github/white-model-import.json
   workflow_dispatch:
     inputs:
       consume_reviewed_batch:
@@ -44,7 +48,7 @@ jobs:
           WHITE_NOTE_URLS: ${{ inputs.white_note_urls }}
           WHITE_VERIFIED_MEDIA: ${{ inputs.verified_media }}
           WHITE_CLASSIFICATION: ${{ inputs.classification }}
-          USE_REVIEWED_BATCH: ${{ inputs.consume_reviewed_batch }}
+          USE_REVIEWED_BATCH: ${{ github.event_name == 'push' || inputs.consume_reviewed_batch }}
         run: |
           python3 catalog.py validate
           python3 -m unittest discover -v
