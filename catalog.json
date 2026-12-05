@@ -4319,6 +4319,331 @@
         "sha256": "7af229973a4d16150a2ebe738dbd2860a56c7585db7e82de8b376f1c6606a8d3",
         "sizeBytes": 3363931
       }
+    },
+    {
+      "id": "xhs:6b117af8000000001203befd",
+      "title": "古典舞纱球舞 | 白膜拆解",
+      "originalTitle": "古典舞纱球舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b117af8000000001203befd",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 22.105442,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f6ac684eafb5de921a6d3d122111a3ad23d0f78ad58276277078a58ac56b0ec4.jpg",
+        "sha256": "f6ac684eafb5de921a6d3d122111a3ad23d0f78ad58276277078a58ac56b0ec4",
+        "sizeBytes": 7981
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-07258d9a9d43a50d9806a2b0c8cc9fd5199ff59f772caa206e7c3f7e90aeef3b.mp4",
+        "sha256": "07258d9a9d43a50d9806a2b0c8cc9fd5199ff59f772caa206e7c3f7e90aeef3b",
+        "sizeBytes": 2841325
+      }
+    },
+    {
+      "id": "xhs:6b117c0e000000000b0383ca",
+      "title": "双人舞剑太惊艳了 | 白膜拆解",
+      "originalTitle": "双人舞剑太惊艳了 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b117c0e000000000b0383ca",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 28.049751,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-b125e06f0ab0b6e1fd3c2b9188735bb76e4844998eb27a3a0a4efa9419f2f145.jpg",
+        "sha256": "b125e06f0ab0b6e1fd3c2b9188735bb76e4844998eb27a3a0a4efa9419f2f145",
+        "sizeBytes": 6459
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e65a7b1be67936ad6da54d93fa93c996098767bed65d5a5e04a19fbaff3af175.mp4",
+        "sha256": "e65a7b1be67936ad6da54d93fa93c996098767bed65d5a5e04a19fbaff3af175",
+        "sizeBytes": 3694579
+      }
+    },
+    {
+      "id": "xhs:6b117de3000000002903c2bf",
+      "title": "最新惊艳转场 覆面系 | 白膜拆解",
+      "originalTitle": "最新惊艳转场 覆面系 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b117de3000000002903c2bf",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [],
+      "durationSeconds": 12.074399,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a0462cdc0b89b57a32aa01150e03ac619d619c2e895c0c5fb0c48f3151042c6c.jpg",
+        "sha256": "a0462cdc0b89b57a32aa01150e03ac619d619c2e895c0c5fb0c48f3151042c6c",
+        "sizeBytes": 7535
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a78b57dc50f348c18f9d3ca4f79231fbaea40c1b3b2edfe508acea472d3efd09.mp4",
+        "sha256": "a78b57dc50f348c18f9d3ca4f79231fbaea40c1b3b2edfe508acea472d3efd09",
+        "sizeBytes": 1618564
+      }
+    },
+    {
+      "id": "xhs:6b117ebc000000000901cdae",
+      "title": "与天齐-古典舞 | 白膜拆解",
+      "originalTitle": "与天齐-古典舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b117ebc000000000901cdae",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 29.81449,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a6d4be15f3c4a68e0dc052e070a71d6f07c15dfefd12979235307b39962efa81.jpg",
+        "sha256": "a6d4be15f3c4a68e0dc052e070a71d6f07c15dfefd12979235307b39962efa81",
+        "sizeBytes": 7350
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-1b6ea32492bbf3d8e2f7872f926e912b7d9acb33d41aabef1b2b503a468ffa30.mp4",
+        "sha256": "1b6ea32492bbf3d8e2f7872f926e912b7d9acb33d41aabef1b2b503a468ffa30",
+        "sizeBytes": 3594810
+      }
+    },
+    {
+      "id": "xhs:6b117feb000000002903c8fb",
+      "title": "现代舞-要你的灵魂跪下来 | 白膜拆解",
+      "originalTitle": "现代舞-要你的灵魂跪下来 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b117feb000000002903c8fb",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [],
+      "durationSeconds": 20.154966,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4e4282e608540f7c5d345a497811388a0cca1b76627411d6721f6db523342682.jpg",
+        "sha256": "4e4282e608540f7c5d345a497811388a0cca1b76627411d6721f6db523342682",
+        "sizeBytes": 13634
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-dbec331ffa9d5ab0eeb2ff129b86d162be8beaf0eece2cb4189989bee96c3e83.mp4",
+        "sha256": "dbec331ffa9d5ab0eeb2ff129b86d162be8beaf0eece2cb4189989bee96c3e83",
+        "sizeBytes": 3283455
+      }
+    },
+    {
+      "id": "xhs:6b1182060000000009015d82",
+      "title": "剑簪花-古典舞太有意境了 | 白膜拆解",
+      "originalTitle": "剑簪花-古典舞太有意境了 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1182060000000009015d82",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 30.046689,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ec9e84a9b2cbe3e607713f1a767993b080505b3e57701cfe696b2ad747ff9ee9.jpg",
+        "sha256": "ec9e84a9b2cbe3e607713f1a767993b080505b3e57701cfe696b2ad747ff9ee9",
+        "sizeBytes": 5961
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6db309ab883c94ec38d447436a339d6eca949e88568c2897d977004bff2a8e5e.mp4",
+        "sha256": "6db309ab883c94ec38d447436a339d6eca949e88568c2897d977004bff2a8e5e",
+        "sizeBytes": 1926784
+      }
+    },
+    {
+      "id": "xhs:6b126c2e0000000028021a52",
+      "title": "是谁的🗡️？复刻提示词⬇️",
+      "originalTitle": "是谁的🗡️？复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b126c2e0000000028021a52",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 12.1,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4f46aba43487fb15764213f5dea383a258c73f26c0c74427ac4d773077d13d07.jpg",
+        "sha256": "4f46aba43487fb15764213f5dea383a258c73f26c0c74427ac4d773077d13d07",
+        "sizeBytes": 8165
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a90ad42854e83a1fc1f61055721060cfcd41136a149c1d241431c8fffc707b38.mp4",
+        "sha256": "a90ad42854e83a1fc1f61055721060cfcd41136a149c1d241431c8fffc707b38",
+        "sizeBytes": 2250734
+      }
+    },
+    {
+      "id": "xhs:6b12831b0000000028022cde",
+      "title": "时间在倒退2",
+      "originalTitle": "时间在倒退2",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b12831b0000000028022cde",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [],
+      "durationSeconds": 12.125,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d63b063beb19a554ae1348a6ccc4d5997fa3915c2c03b5f331ab1e64ab700986.jpg",
+        "sha256": "d63b063beb19a554ae1348a6ccc4d5997fa3915c2c03b5f331ab1e64ab700986",
+        "sizeBytes": 8133
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-ce89551a5bbcd815f0d58884b3b7d38569dddb6632933369428a1ab483d12e55.mp4",
+        "sha256": "ce89551a5bbcd815f0d58884b3b7d38569dddb6632933369428a1ab483d12e55",
+        "sizeBytes": 1574026
+      }
+    },
+    {
+      "id": "xhs:6b12831d000000002501c987",
+      "title": "小朋友比心",
+      "originalTitle": "小朋友比心",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b12831d000000002501c987",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [],
+      "durationSeconds": 11.0,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-01a96edeea7aab5e021d8374cf85770f07a38852a20cb228b960c091068def38.jpg",
+        "sha256": "01a96edeea7aab5e021d8374cf85770f07a38852a20cb228b960c091068def38",
+        "sizeBytes": 9303
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-fae4aff61adc9d158905ae601b2efb58256ca4056671ff9b67ab620e3e14735f.mp4",
+        "sha256": "fae4aff61adc9d158905ae601b2efb58256ca4056671ff9b67ab620e3e14735f",
+        "sizeBytes": 1141506
+      }
+    },
+    {
+      "id": "xhs:6b12a845000000000202e838",
+      "title": "醉剑 复刻提示词⬇️",
+      "originalTitle": "醉剑 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b12a845000000000202e838",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [],
+      "durationSeconds": 23.133333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-be1d566e9103a1b669227c128fb56bf958aa15aee20b6d573611e1c9f4e0df34.jpg",
+        "sha256": "be1d566e9103a1b669227c128fb56bf958aa15aee20b6d573611e1c9f4e0df34",
+        "sizeBytes": 6929
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-d353ca38155ffc3d8b6cd4564ba63c0878f470aef832fde33a2bcdecad25ef33.mp4",
+        "sha256": "d353ca38155ffc3d8b6cd4564ba63c0878f470aef832fde33a2bcdecad25ef33",
+        "sizeBytes": 3717526
+      }
+    },
+    {
+      "id": "xhs:6b12b3e0000000000901a927",
+      "title": "优雅舞二弹，超级优雅可直接使用，提示词：",
+      "originalTitle": "优雅舞二弹，超级优雅可直接使用，提示词：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b12b3e0000000000901a927",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 18.01873,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-cf5e7eb557147f06e41beec252d9b377cb0fa1e83192f24245597f8024faa7f0.jpg",
+        "sha256": "cf5e7eb557147f06e41beec252d9b377cb0fa1e83192f24245597f8024faa7f0",
+        "sizeBytes": 6491
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0061efcac5c810732cfa9b403040da31612b9fa548c14b425838c3fc51fa9b41.mp4",
+        "sha256": "0061efcac5c810732cfa9b403040da31612b9fa548c14b425838c3fc51fa9b41",
+        "sizeBytes": 2457603
+      }
+    },
+    {
+      "id": "xhs:6b12d7a7000000002a00d4c7",
+      "title": "aespa超酷的女团舞 | 白膜拆解",
+      "originalTitle": "aespa超酷的女团舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b12d7a7000000002a00d4c7",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 24.055918,
+      "width": 720,
+      "height": 960,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a032c86551c141c413e5a94da5c42e5e253fce0b03ad80af86ecb1efa9f1f20f.jpg",
+        "sha256": "a032c86551c141c413e5a94da5c42e5e253fce0b03ad80af86ecb1efa9f1f20f",
+        "sizeBytes": 6389
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-5c1b4880514a18cf2f987261e37746302fd68869fe8b813a5e942e07f5c3c99a.mp4",
+        "sha256": "5c1b4880514a18cf2f987261e37746302fd68869fe8b813a5e942e07f5c3c99a",
+        "sizeBytes": 1817061
+      }
+    },
+    {
+      "id": "xhs:6b1356780000000013006b5c",
+      "title": "《红马》分解镜面教学视频来了，点点关注不迷路，热门舞蹈不错过。红马 古典舞 白模",
+      "originalTitle": "《红马》分解镜面教学视频来了，点点关注不迷路，热门舞蹈不错过。红马 古典舞 白模",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1356780000000013006b5c",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 56.910658,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-5ede0cf28f34b686f7c078103c7582c0598ff0f3e647680475ef84986fa4026d.jpg",
+        "sha256": "5ede0cf28f34b686f7c078103c7582c0598ff0f3e647680475ef84986fa4026d",
+        "sizeBytes": 10546
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c85b266e406e50cebce2879e78e431efbe12da0cef934c6f14335b7e40ad8c5f.mp4",
+        "sha256": "c85b266e406e50cebce2879e78e431efbe12da0cef934c6f14335b7e40ad8c5f",
+        "sizeBytes": 7305538
+      }
     }
   ]
 }
