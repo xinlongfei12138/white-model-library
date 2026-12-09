@@ -5645,6 +5645,168 @@
       }
     },
     {
+      "id": "xhs:6b16c2e5000000001300831e",
+      "title": "pocketlocket女团舞",
+      "originalTitle": "pocketlocket女团舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16c2e5000000001300831e",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "女团舞"
+      ],
+      "durationSeconds": 12.051179,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-58060f0509c3915d50c915468f0f26298067d21f578c7e4ea47c82df7088dcfc.jpg",
+        "sha256": "58060f0509c3915d50c915468f0f26298067d21f578c7e4ea47c82df7088dcfc",
+        "sizeBytes": 10230
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-21f547b0257f9d6db6eca365b10bad75efdcb4e71de1aff883c97f8911a9c8d6.mp4",
+        "sha256": "21f547b0257f9d6db6eca365b10bad75efdcb4e71de1aff883c97f8911a9c8d6",
+        "sizeBytes": 1721470
+      }
+    },
+    {
+      "id": "xhs:6b16c410000000000d03b102",
+      "title": "碉堡了的双人滑雪",
+      "originalTitle": "碉堡了的双人滑雪 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16c410000000000d03b102",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [
+        "双人",
+        "滑雪"
+      ],
+      "durationSeconds": 19.620907,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c86139e69261c8d32c61f67e0d46228bf94628f5e61523f42b45ba28a98fab51.jpg",
+        "sha256": "c86139e69261c8d32c61f67e0d46228bf94628f5e61523f42b45ba28a98fab51",
+        "sizeBytes": 6343
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c74fbcb9af69508ee3c359ea54f6cb655105153f7388cc85cff60a565276a3ed.mp4",
+        "sha256": "c74fbcb9af69508ee3c359ea54f6cb655105153f7388cc85cff60a565276a3ed",
+        "sizeBytes": 1934024
+      }
+    },
+    {
+      "id": "xhs:6b16c78d0000000029012cea",
+      "title": "超帅whidper团舞",
+      "originalTitle": "超帅whidper团舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16c78d0000000029012cea",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "团舞"
+      ],
+      "durationSeconds": 19.435147,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-007cddfddfe82301fb4bc0fd528f849cf80c240e919e291242730f90634ab4a2.jpg",
+        "sha256": "007cddfddfe82301fb4bc0fd528f849cf80c240e919e291242730f90634ab4a2",
+        "sizeBytes": 12095
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-935608fdcda8277aa48864d14d6a436f46c8ed98424b6135935d82a359e1624b.mp4",
+        "sha256": "935608fdcda8277aa48864d14d6a436f46c8ed98424b6135935d82a359e1624b",
+        "sizeBytes": 3231761
+      }
+    },
+    {
+      "id": "xhs:6b16c9dc000000002903c902",
+      "title": "lalaland双人转单人",
+      "originalTitle": "lalaland双人转单人 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16c9dc000000002903c902",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "爱乐之城"
+      ],
+      "durationSeconds": 24.868617,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-64043ee17681b573800e64a09cce09b8c3b297de9b9e61d79e737230beee0235.jpg",
+        "sha256": "64043ee17681b573800e64a09cce09b8c3b297de9b9e61d79e737230beee0235",
+        "sizeBytes": 10898
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c24914e8eb6ffaefd09568292d93f18b8c2c03a8057750103cff2ca2f9b615ac.mp4",
+        "sha256": "c24914e8eb6ffaefd09568292d93f18b8c2c03a8057750103cff2ca2f9b615ac",
+        "sizeBytes": 2998573
+      }
+    },
+    {
+      "id": "xhs:6b16cbe7000000002a00f3c5",
+      "title": "北美练习生舞蹈",
+      "originalTitle": "北美练习生舞蹈 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16cbe7000000002a00f3c5",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [],
+      "durationSeconds": 16.97381,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e7b2d93b7b88bc6bbc267d014c6e9c3c4cbd79010d42467fcd1a7d1d86a89c89.jpg",
+        "sha256": "e7b2d93b7b88bc6bbc267d014c6e9c3c4cbd79010d42467fcd1a7d1d86a89c89",
+        "sizeBytes": 7103
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-86dfb7097dbb312a427c9ce6aa1a276de46764864fba703516ef9dedf9ed5456.mp4",
+        "sha256": "86dfb7097dbb312a427c9ce6aa1a276de46764864fba703516ef9dedf9ed5456",
+        "sizeBytes": 1838542
+      }
+    },
+    {
+      "id": "xhs:6b16cd2c000000002903d217",
+      "title": "Weneverchoose三人舞",
+      "originalTitle": "Weneverchoose三人舞 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16cd2c000000002903d217",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "三人"
+      ],
+      "durationSeconds": 30.046689,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-3497229cc7ff39a7f0b4dd4a5aea7eea40fd593d5c336abc9360116b12042414.jpg",
+        "sha256": "3497229cc7ff39a7f0b4dd4a5aea7eea40fd593d5c336abc9360116b12042414",
+        "sizeBytes": 9576
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b7f7899744185074a029f1306eb0ff087d497f11d669bfb585f11f11128d7ce5.mp4",
+        "sha256": "b7f7899744185074a029f1306eb0ff087d497f11d669bfb585f11f11128d7ce5",
+        "sizeBytes": 3498586
+      }
+    },
+    {
       "id": "xhs:6b16d0f1000000002503b8ac",
       "title": "绝帅滑雪动作",
       "originalTitle": "绝帅滑雪动作 复刻提示词⬇️",
@@ -5698,6 +5860,90 @@
         "assetName": "video-306150631eda8da418b8c19ab721e93c3bfe3fef420c96dddab069632ba53bdf.mp4",
         "sha256": "306150631eda8da418b8c19ab721e93c3bfe3fef420c96dddab069632ba53bdf",
         "sizeBytes": 3851114
+      }
+    },
+    {
+      "id": "xhs:6b17dc31000000000901a52a",
+      "title": "万茜跳过的查尔斯顿",
+      "originalTitle": "粉丝点的万茜跳过的查尔斯顿，提示词：",
+      "creator": "修图修到三点半",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b17dc31000000000901a52a",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "查尔斯顿"
+      ],
+      "durationSeconds": 43.769705,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-1dc317c73984c20b7b2440361df63c0fb8fcec3b032b8bb70b198377ed8d64df.jpg",
+        "sha256": "1dc317c73984c20b7b2440361df63c0fb8fcec3b032b8bb70b198377ed8d64df",
+        "sizeBytes": 7972
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c5f9a801ab35f10502b1c4e42010397177850768f3dbe37a28d6225c825a05a2.mp4",
+        "sha256": "c5f9a801ab35f10502b1c4e42010397177850768f3dbe37a28d6225c825a05a2",
+        "sizeBytes": 5629550
+      }
+    },
+    {
+      "id": "xhs:6b17e433000000000b03b268",
+      "title": "滑雪动作",
+      "originalTitle": "滑雪动作 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b17e433000000000b03b268",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [
+        "单人",
+        "滑雪"
+      ],
+      "durationSeconds": 22.035737,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f57e7bcf572a6751665ef835fbb7ba75fe5541ebf38bb1716dd15a8fd5dbeb97.jpg",
+        "sha256": "f57e7bcf572a6751665ef835fbb7ba75fe5541ebf38bb1716dd15a8fd5dbeb97",
+        "sizeBytes": 6042
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a826296fc920a9e77d33ec6ed750bec1a4c25c5992274b2c61423296324c09ad.mp4",
+        "sha256": "a826296fc920a9e77d33ec6ed750bec1a4c25c5992274b2c61423296324c09ad",
+        "sizeBytes": 2704590
+      }
+    },
+    {
+      "id": "xhs:6b1827e10000000028023398",
+      "title": "真有人用这种大刀？",
+      "originalTitle": "真有人用这种大刀？ 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1827e10000000028023398",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [
+        "单人",
+        "刀术"
+      ],
+      "durationSeconds": 23.066667,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-fd81df135b587b6098f54ff05ac6867d7918504bb345e668cac77b6e43f77cf4.jpg",
+        "sha256": "fd81df135b587b6098f54ff05ac6867d7918504bb345e668cac77b6e43f77cf4",
+        "sizeBytes": 7974
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-7b6dd5e391aff83f9ee4dd64e52660d991f2855fc236f4c82477ee7cdd746366.mp4",
+        "sha256": "7b6dd5e391aff83f9ee4dd64e52660d991f2855fc236f4c82477ee7cdd746366",
+        "sizeBytes": 3065970
       }
     }
   ]
