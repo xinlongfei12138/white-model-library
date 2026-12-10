@@ -5945,6 +5945,232 @@
         "sha256": "7b6dd5e391aff83f9ee4dd64e52660d991f2855fc236f4c82477ee7cdd746366",
         "sizeBytes": 3065970
       }
+    },
+    {
+      "id": "xhs:6b18cb99000000001b028bd8",
+      "title": "安室奈美惠舞蹈",
+      "originalTitle": "安室奈美惠舞蹈 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b18cb99000000001b028bd8",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "团舞",
+        "安室奈美惠"
+      ],
+      "durationSeconds": 16.045011,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c4861383f61195f83d1dfe0aa3c9b1fdb67c6292ea9c1089317ea4444039644d.jpg",
+        "sha256": "c4861383f61195f83d1dfe0aa3c9b1fdb67c6292ea9c1089317ea4444039644d",
+        "sizeBytes": 17076
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-4457b5b40ed2bd460136023c20174d056fb50f8294ddc18ffe05f6c381e39b8d.mp4",
+        "sha256": "4457b5b40ed2bd460136023c20174d056fb50f8294ddc18ffe05f6c381e39b8d",
+        "sizeBytes": 2494014
+      }
+    },
+    {
+      "id": "xhs:6b18cc930000000015024d8c",
+      "title": "resenha洗脑舞02",
+      "originalTitle": "resenha洗脑舞02 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b18cc930000000015024d8c",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "三人",
+        "Resenha"
+      ],
+      "durationSeconds": 18.11161,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-be1491631a4f8ec14cec688ce45b4f59d61fa0618e80ca7d36e163f6a83283cc.jpg",
+        "sha256": "be1491631a4f8ec14cec688ce45b4f59d61fa0618e80ca7d36e163f6a83283cc",
+        "sizeBytes": 14441
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-49433f1bd110ca47d4ccebf46f0ad3f35fd71305baf6166c9d4dc13e7bd5dcf6.mp4",
+        "sha256": "49433f1bd110ca47d4ccebf46f0ad3f35fd71305baf6166c9d4dc13e7bd5dcf6",
+        "sizeBytes": 2649874
+      }
+    },
+    {
+      "id": "xhs:6b18d8a0000000000202c1a5",
+      "title": "冰舞",
+      "originalTitle": "冰舞 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b18d8a0000000000202c1a5",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [
+        "单人",
+        "花样滑冰"
+      ],
+      "durationSeconds": 12.631655,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-fd79ff2e29fa0f7a218b13aaa775896430fca0a803195066b40efe7b17ca171c.jpg",
+        "sha256": "fd79ff2e29fa0f7a218b13aaa775896430fca0a803195066b40efe7b17ca171c",
+        "sizeBytes": 6313
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-d23ae9d01b718d9edae16761cdeaf66114215f842e92a60266af3459ad1f12f3.mp4",
+        "sha256": "d23ae9d01b718d9edae16761cdeaf66114215f842e92a60266af3459ad1f12f3",
+        "sizeBytes": 869754
+      }
+    },
+    {
+      "id": "xhs:6b1923fc000000001b028dda",
+      "title": "咏春｜分解镜面教学",
+      "originalTitle": "《咏春》分解镜面教学视频来了，点点关注不迷路，热门舞蹈不错过。#咏春 #古典舞 #白模舞蹈 #weeklypick #自学舞蹈 #舞蹈教程 #自学舞蹈打卡 原创: 阿莎莎.",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1923fc000000001b028dda",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "咏春",
+        "古典舞",
+        "镜面教学"
+      ],
+      "durationSeconds": 56.190839,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f51628fc86ee5d563dc71563b773aeb63c489132b73b87908fb67cb7f1e7c7a2.jpg",
+        "sha256": "f51628fc86ee5d563dc71563b773aeb63c489132b73b87908fb67cb7f1e7c7a2",
+        "sizeBytes": 9136
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-687e01b41a7cfe584a4daab54ca4c6701616ba5721b1ce27e5cd48350138a160.mp4",
+        "sha256": "687e01b41a7cfe584a4daab54ca4c6701616ba5721b1ce27e5cd48350138a160",
+        "sizeBytes": 3476745
+      }
+    },
+    {
+      "id": "xhs:6b193e23000000000d03a8dc",
+      "title": "瓜蛋摇",
+      "originalTitle": "瓜蛋摇! 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b193e23000000000d03a8dc",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "瓜蛋摇"
+      ],
+      "durationSeconds": 16.233333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-42f6294cf0a43ba7fb00437332b19d1d519f945cf3abab126b8b86e65b46f7b1.jpg",
+        "sha256": "42f6294cf0a43ba7fb00437332b19d1d519f945cf3abab126b8b86e65b46f7b1",
+        "sizeBytes": 10246
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e70f67dfe5797d19f882871b97ecfc66b35e966ea51ba229ed17968fa81b36cc.mp4",
+        "sha256": "e70f67dfe5797d19f882871b97ecfc66b35e966ea51ba229ed17968fa81b36cc",
+        "sizeBytes": 3450149
+      }
+    },
+    {
+      "id": "xhs:6b198b44000000000401f1af",
+      "title": "超炫酷最新覆面系",
+      "originalTitle": "超炫酷最新覆面系 | 爆款拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b198b44000000000401f1af",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "覆面系",
+        "转场"
+      ],
+      "durationSeconds": 14.048095,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9e184c0ed9d9fa763b8696966925bb0cc920d2ee2825fdaf481bef9eb2a51f1d.jpg",
+        "sha256": "9e184c0ed9d9fa763b8696966925bb0cc920d2ee2825fdaf481bef9eb2a51f1d",
+        "sizeBytes": 12464
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-c30a1f6317915b90d050dcc436774e21d6a979c37156da21ddc15be7da580fe6.mp4",
+        "sha256": "c30a1f6317915b90d050dcc436774e21d6a979c37156da21ddc15be7da580fe6",
+        "sizeBytes": 1683183
+      }
+    },
+    {
+      "id": "xhs:6b198c6e000000001100dc47",
+      "title": "Insomnia卡点摇",
+      "originalTitle": "Insomnia卡点摇 | 白膜拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b198c6e000000001100dc47",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "卡点舞"
+      ],
+      "durationSeconds": 26.052834,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-66f0f9e3b6000d560f2573fa044d9340a7c84feca4580e9ee65d6efec2dbc05f.jpg",
+        "sha256": "66f0f9e3b6000d560f2573fa044d9340a7c84feca4580e9ee65d6efec2dbc05f",
+        "sizeBytes": 7571
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-7361710f9f6a054584dfb6777c5a7db6bf1ac54383e48d0abec29afa92a17cd9.mp4",
+        "sha256": "7361710f9f6a054584dfb6777c5a7db6bf1ac54383e48d0abec29afa92a17cd9",
+        "sizeBytes": 1578877
+      }
+    },
+    {
+      "id": "xhs:6b1a13a20000000013008f50",
+      "title": "婚纱转场+++",
+      "originalTitle": "婚纱转场+++",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a13a20000000013008f50",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "婚纱",
+        "转场"
+      ],
+      "durationSeconds": 13.133333,
+      "width": 1024,
+      "height": 576,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-817f5cfd5ba81f0292fc21dc3a0432f8bd2655c538a0c8cd474bb9b556f6dde0.jpg",
+        "sha256": "817f5cfd5ba81f0292fc21dc3a0432f8bd2655c538a0c8cd474bb9b556f6dde0",
+        "sizeBytes": 10496
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-41b94db8696ebfca094175d09a6b437992e9e2b3fb769188e6c1315648432d72.mp4",
+        "sha256": "41b94db8696ebfca094175d09a6b437992e9e2b3fb769188e6c1315648432d72",
+        "sizeBytes": 1009171
+      }
     }
   ]
 }
