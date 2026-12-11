@@ -6144,6 +6144,34 @@
       }
     },
     {
+      "id": "xhs:6b198ddf000000001b02bdc2",
+      "title": "这个舞太洗脑了",
+      "originalTitle": "这个舞太洗脑了",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b198ddf000000001b02bdc2",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "舞蹈"
+      ],
+      "durationSeconds": 15.033333,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f9181f823789dd0288e79ac1289358f2acf8fdbc14e32702fa9e98f6d10525bf.jpg",
+        "sha256": "f9181f823789dd0288e79ac1289358f2acf8fdbc14e32702fa9e98f6d10525bf",
+        "sizeBytes": 8322
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-befd8bd37636743a144280a8a17aa4b430636f08cfb90bf53d5b4ce78cc52b3b.mp4",
+        "sha256": "befd8bd37636743a144280a8a17aa4b430636f08cfb90bf53d5b4ce78cc52b3b",
+        "sizeBytes": 1254700
+      }
+    },
+    {
       "id": "xhs:6b1a13a20000000013008f50",
       "title": "婚纱转场+++",
       "originalTitle": "婚纱转场+++",
@@ -6170,6 +6198,173 @@
         "assetName": "video-41b94db8696ebfca094175d09a6b437992e9e2b3fb769188e6c1315648432d72.mp4",
         "sha256": "41b94db8696ebfca094175d09a6b437992e9e2b3fb769188e6c1315648432d72",
         "sizeBytes": 1009171
+      }
+    },
+    {
+      "id": "xhs:6b1a27f2000000000202d898",
+      "title": "一整个被滑雪帅到了❄️复刻提示词⬇️",
+      "originalTitle": "一整个被滑雪帅到了❄️复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a27f2000000000202d898",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [
+        "单人",
+        "滑雪"
+      ],
+      "durationSeconds": 9.483333,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-237e6e6d228c86b2929de4780fbf99bdf997f4f39a83ca593214baecbdbb5db8.jpg",
+        "sha256": "237e6e6d228c86b2929de4780fbf99bdf997f4f39a83ca593214baecbdbb5db8",
+        "sizeBytes": 9461
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a992e44226aebafd513d84b733ce9a79d0fb61de0b093b92d41c37b84da22926.mp4",
+        "sha256": "a992e44226aebafd513d84b733ce9a79d0fb61de0b093b92d41c37b84da22926",
+        "sizeBytes": 3363600
+      }
+    },
+    {
+      "id": "xhs:6b1a5bbd0000000028020429",
+      "title": "Shotaro将太郎团舞",
+      "originalTitle": "Shotaro将太郎团舞",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a5bbd0000000028020429",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "团舞",
+        "Shotaro"
+      ],
+      "durationSeconds": 19.033333,
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ce0c07330228b36b0c86251b633132f7850fb0350b6c4833836e6674155dda38.jpg",
+        "sha256": "ce0c07330228b36b0c86251b633132f7850fb0350b6c4833836e6674155dda38",
+        "sizeBytes": 12166
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-3c32681340724e3dac02264001ec40c382286a7e20f15e10c86db148511df7a8.mp4",
+        "sha256": "3c32681340724e3dac02264001ec40c382286a7e20f15e10c86db148511df7a8",
+        "sizeBytes": 3104117
+      }
+    },
+    {
+      "id": "xhs:6b1a5cd2000000000c00e557",
+      "title": "恋爱的条件-不太聪明版",
+      "originalTitle": "恋爱的条件-不太聪明版",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a5cd2000000000c00e557",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "恋爱的条件"
+      ],
+      "durationSeconds": 18.033333,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-71792c77908f56b77c0a3bfcd6187f3a45106e23c0969d7041369c392829d3df.jpg",
+        "sha256": "71792c77908f56b77c0a3bfcd6187f3a45106e23c0969d7041369c392829d3df",
+        "sizeBytes": 10851
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-857d79bbc9bbdb834802b2c5104980105fb46c506b92932813c6b2c3c9261b56.mp4",
+        "sha256": "857d79bbc9bbdb834802b2c5104980105fb46c506b92932813c6b2c3c9261b56",
+        "sizeBytes": 1342581
+      }
+    },
+    {
+      "id": "xhs:6b1a88c5000000000202d153",
+      "title": "正在练习冲雪!!!复刻提示词⬇️",
+      "originalTitle": "正在练习冲雪!!!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a88c5000000000202d153",
+      "category": "uncategorized",
+      "subcategory": "pending",
+      "tags": [
+        "单人",
+        "滑雪"
+      ],
+      "durationSeconds": 26.383333,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d72fe812671dd5e746cbaa1c353969feb2dac4447d724075fa3283488fad422e.jpg",
+        "sha256": "d72fe812671dd5e746cbaa1c353969feb2dac4447d724075fa3283488fad422e",
+        "sizeBytes": 3101
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-2305c136bc3bd56329c5a78bfa89961b4e4b85873ea1a0f288e13bdc37671bc4.mp4",
+        "sha256": "2305c136bc3bd56329c5a78bfa89961b4e4b85873ea1a0f288e13bdc37671bc4",
+        "sizeBytes": 5933882
+      }
+    },
+    {
+      "id": "xhs:6b1a8cb5000000000c00dfcd",
+      "title": "第18课｜无情画",
+      "originalTitle": "第18课｜无情画",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a8cb5000000000c00dfcd",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "古典舞"
+      ],
+      "durationSeconds": 25.541667,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ee68c2bbb9185dc78b14b4189f19abc918806b14adae92803f65332e5569459c.jpg",
+        "sha256": "ee68c2bbb9185dc78b14b4189f19abc918806b14adae92803f65332e5569459c",
+        "sizeBytes": 8121
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-a11693d2f38bf171c6247437062e5eb50f3f463cf6f1d17a6d8df56e1db750b1.mp4",
+        "sha256": "a11693d2f38bf171c6247437062e5eb50f3f463cf6f1d17a6d8df56e1db750b1",
+        "sizeBytes": 1193911
+      }
+    },
+    {
+      "id": "xhs:6b1a978c000000001203dcf8",
+      "title": "要抱抱最新素材提示词，可直接使用",
+      "originalTitle": "要抱抱最新素材提示词，可直接使用",
+      "creator": "白模舞蹈动作教学",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a978c000000001203dcf8",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人"
+      ],
+      "durationSeconds": 9.5,
+      "width": 1440,
+      "height": 2562,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-99f6d042ab9da6a987119e9dbeecb8b96a4d49a2d3beb195ed20924071056316.jpg",
+        "sha256": "99f6d042ab9da6a987119e9dbeecb8b96a4d49a2d3beb195ed20924071056316",
+        "sizeBytes": 11674
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-71e9e301be5eca75b52b216a03deb995dc79c16d9e27efbc14a26cfc0829d641.mp4",
+        "sha256": "71e9e301be5eca75b52b216a03deb995dc79c16d9e27efbc14a26cfc0829d641",
+        "sizeBytes": 1789119
       }
     }
   ]
