@@ -7468,6 +7468,151 @@
         "sha256": "edc0847fc5c40757339f37614d3f1f4fc36e404d077e5b6132457ee7e73ac422",
         "sizeBytes": 23521215
       }
+    },
+    {
+      "id": "xhs:6b215226000000001b02a398",
+      "title": "双手绕腕手势舞",
+      "originalTitle": "很简单的手势舞，可直接复刻，学习",
+      "creator": "白模舞蹈动作教学",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b215226000000001b02a398",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [
+        "单人",
+        "手势舞",
+        "半身"
+      ],
+      "durationSeconds": 11.075941,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-abb64af28da7f22b18b9a113e318b812b0b887a2ed6cea6a7336958d445aefa2.jpg",
+        "sha256": "abb64af28da7f22b18b9a113e318b812b0b887a2ed6cea6a7336958d445aefa2",
+        "sizeBytes": 12376
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-7e360cc818264cb25efa1fa61df95e1420e4a3d6465325cebd1b572e08427a4f.mp4",
+        "sha256": "7e360cc818264cb25efa1fa61df95e1420e4a3d6465325cebd1b572e08427a4f",
+        "sizeBytes": 3225628
+      }
+    },
+    {
+      "id": "xhs:6b21f6ec000000000b0043a0",
+      "title": "婚纱转场++",
+      "originalTitle": "婚纱转场++",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b21f6ec000000000b0043a0",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "婚纱",
+        "转场"
+      ],
+      "durationSeconds": 11.333333,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4d5740b5799f4e39d6e33790219e095cd7547baabae17f3f2e98da105c88651d.jpg",
+        "sha256": "4d5740b5799f4e39d6e33790219e095cd7547baabae17f3f2e98da105c88651d",
+        "sizeBytes": 7910
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-27dd1046227cd14af50a4674333a68da404855fe02c45a86f4db6ce07fbdb4d8.mp4",
+        "sha256": "27dd1046227cd14af50a4674333a68da404855fe02c45a86f4db6ce07fbdb4d8",
+        "sizeBytes": 1856225
+      }
+    },
+    {
+      "id": "xhs:6b221361000000002903f405",
+      "title": "你知道这是哪一段吗｜双人武术演示",
+      "originalTitle": "你知道这是哪一段吗？复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b221361000000002903f405",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [
+        "双人",
+        "武术",
+        "动作表演"
+      ],
+      "durationSeconds": 27.8,
+      "width": 1998,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8091438917a627ed8fd93067dfe57235ca009d0341ba281dda365804e90c71a5.jpg",
+        "sha256": "8091438917a627ed8fd93067dfe57235ca009d0341ba281dda365804e90c71a5",
+        "sizeBytes": 6157
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-89f9d20e07456433ead696f8b8708fb14f802c360e3d5536ea70b5446ee19df1.mp4",
+        "sha256": "89f9d20e07456433ead696f8b8708fb14f802c360e3d5536ea70b5446ee19df1",
+        "sizeBytes": 7917902
+      }
+    },
+    {
+      "id": "xhs:6b2262a9000000001203fb7f",
+      "title": "光亮｜分解镜面教学",
+      "originalTitle": "《光亮》分解镜面教学视频",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2262a9000000001203fb7f",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "古典舞",
+        "镜面教学",
+        "红绸"
+      ],
+      "durationSeconds": 45.950839,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-a85d5445d6fd908abec675822aceb700084bf19fad14478c3ea469a463b972dc.jpg",
+        "sha256": "a85d5445d6fd908abec675822aceb700084bf19fad14478c3ea469a463b972dc",
+        "sizeBytes": 17734
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e7d4d6f5a9101091f7eee98a7e1fb93fc9f93b5afd0f3801e207664167a537f9.mp4",
+        "sha256": "e7d4d6f5a9101091f7eee98a7e1fb93fc9f93b5afd0f3801e207664167a537f9",
+        "sizeBytes": 17419797
+      }
+    },
+    {
+      "id": "xhs:6b226fe70000000004027536",
+      "title": "你知道这是哪一段吗｜双人徒手对打",
+      "originalTitle": "你知道这是哪一段吗？复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b226fe70000000004027536",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [
+        "双人",
+        "动作表演"
+      ],
+      "durationSeconds": 23.966667,
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-97368a9712ebda4e460cb99244c8270e739696d659b4bdcb658616d442bb99ba.jpg",
+        "sha256": "97368a9712ebda4e460cb99244c8270e739696d659b4bdcb658616d442bb99ba",
+        "sizeBytes": 8243
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6030d5d231717ffae168e54285d61d6fc1c0137158bdd3060e9fda258bbafe2d.mp4",
+        "sha256": "6030d5d231717ffae168e54285d61d6fc1c0137158bdd3060e9fda258bbafe2d",
+        "sizeBytes": 8217257
+      }
     }
   ]
 }
