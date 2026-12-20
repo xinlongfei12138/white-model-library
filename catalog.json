@@ -6818,6 +6818,34 @@
       }
     },
     {
+      "id": "xhs:6b1c1cc70000000004027eb3",
+      "title": "热舞单人舞",
+      "originalTitle": "热舞单人舞💗| 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1c1cc70000000004027eb3",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "热舞"
+      ],
+      "durationSeconds": 13.305057,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-21705a6fd48b6b42b75cea806e7b4acc9404fed28aca5421cb50269b1c1e0367.jpg",
+        "sha256": "21705a6fd48b6b42b75cea806e7b4acc9404fed28aca5421cb50269b1c1e0367",
+        "sizeBytes": 6414
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-61d4999903e598fb40091f1944bb6495018c0213133e3c10791f586eb475c267.mp4",
+        "sha256": "61d4999903e598fb40091f1944bb6495018c0213133e3c10791f586eb475c267",
+        "sizeBytes": 1430652
+      }
+    },
+    {
       "id": "xhs:6b1ccdd4000000000202f2f2",
       "title": "你们跳舞也这样吗",
       "originalTitle": "你们跳舞也这样吗？复刻提示词⬇️",
@@ -7017,6 +7045,34 @@
       }
     },
     {
+      "id": "xhs:6b1d626c000000000901a0bd",
+      "title": "Genie 女团舞",
+      "originalTitle": "Genie女团舞 | 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1d626c000000000901a0bd",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "五人",
+        "女团舞"
+      ],
+      "durationSeconds": 15.046553,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ca8e7df21443fdb2b355b71cf81214521101f6535910d23e19f4777a6af6a26d.jpg",
+        "sha256": "ca8e7df21443fdb2b355b71cf81214521101f6535910d23e19f4777a6af6a26d",
+        "sizeBytes": 16360
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f7e5c5ac0090c0d4aa1fec3e4ad26c891315f12694ff6e111601dd642b04d15e.mp4",
+        "sha256": "f7e5c5ac0090c0d4aa1fec3e4ad26c891315f12694ff6e111601dd642b04d15e",
+        "sizeBytes": 3502471
+      }
+    },
+    {
       "id": "xhs:6b1d636d000000000202c38a",
       "title": "黑猫塑变装",
       "originalTitle": "黑猫塑变装🐈‍⬛ | 白模拆解",
@@ -7071,6 +7127,35 @@
         "assetName": "video-cf3b8cd800077ac719dd9c673b5434f3d6df9235770f98c7e82afde01ea5b38d.mp4",
         "sha256": "cf3b8cd800077ac719dd9c673b5434f3d6df9235770f98c7e82afde01ea5b38d",
         "sizeBytes": 4398685
+      }
+    },
+    {
+      "id": "xhs:6b1d67d7000000000e001385",
+      "title": "Waving 手势舞",
+      "originalTitle": "waving 手势舞 | 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1d67d7000000000e001385",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [
+        "单人",
+        "手势舞",
+        "半身"
+      ],
+      "durationSeconds": 13.723016,
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e3ea56f79fd12f00a8ee6f5fb3fba7ba74029e072fcc57a9664b4e7cd8a893c7.jpg",
+        "sha256": "e3ea56f79fd12f00a8ee6f5fb3fba7ba74029e072fcc57a9664b4e7cd8a893c7",
+        "sizeBytes": 5385
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-f6b3d814102e0c66251dace9340dc22566155913d0ada8741c98fb34e1ba7a3a.mp4",
+        "sha256": "f6b3d814102e0c66251dace9340dc22566155913d0ada8741c98fb34e1ba7a3a",
+        "sizeBytes": 2592594
       }
     },
     {
@@ -7612,6 +7697,497 @@
         "assetName": "video-6030d5d231717ffae168e54285d61d6fc1c0137158bdd3060e9fda258bbafe2d.mp4",
         "sha256": "6030d5d231717ffae168e54285d61d6fc1c0137158bdd3060e9fda258bbafe2d",
         "sizeBytes": 8217257
+      }
+    },
+    {
+      "id": "xhs:6b229e8d0000000028022941",
+      "title": "见喜欢的人，用飞的",
+      "originalTitle": "见喜欢的人，用飞的!复刻提示词",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b229e8d0000000028022941",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "多人",
+        "婚礼",
+        "飞扑"
+      ],
+      "durationSeconds": 11.633333,
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-2e14bc04815de65ae7ad47cd8ebb69ef06024c75b05bbd59d8b5d6a614f8027e.jpg",
+        "sha256": "2e14bc04815de65ae7ad47cd8ebb69ef06024c75b05bbd59d8b5d6a614f8027e",
+        "sizeBytes": 4041
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-d7b6ba2f47cf6b7141872112626284c3559db59a70bd74bc454b85f8fa8cf48f.mp4",
+        "sha256": "d7b6ba2f47cf6b7141872112626284c3559db59a70bd74bc454b85f8fa8cf48f",
+        "sizeBytes": 2821058
+      }
+    },
+    {
+      "id": "xhs:6b23690e000000002501ed71",
+      "title": "这一拳下去可不得了",
+      "originalTitle": "这一拳下去可不得了!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b23690e000000002501ed71",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [
+        "单人",
+        "挥拳",
+        "动作表演"
+      ],
+      "durationSeconds": 8.870023,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-777fee16da70ec3c71e9893aad14c99064b77fa6d7978a65c92f83e2fb1a9350.jpg",
+        "sha256": "777fee16da70ec3c71e9893aad14c99064b77fa6d7978a65c92f83e2fb1a9350",
+        "sizeBytes": 8884
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-db701b48a7d6f27f86476e21aa4cefe4892fbf11b244d69d8aa1470b51dd43a4.mp4",
+        "sha256": "db701b48a7d6f27f86476e21aa4cefe4892fbf11b244d69d8aa1470b51dd43a4",
+        "sizeBytes": 10131434
+      }
+    },
+    {
+      "id": "xhs:6b23da6e000000000a03d124",
+      "title": "第21课｜牵丝线",
+      "originalTitle": "第21课 | 《牵丝线》",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b23da6e000000000a03d124",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "古典舞"
+      ],
+      "durationSeconds": 31.582833,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d5d040b7c454e33c95620af5220617fdccfd62ffa0961e97d46ccd8db6551206.jpg",
+        "sha256": "d5d040b7c454e33c95620af5220617fdccfd62ffa0961e97d46ccd8db6551206",
+        "sizeBytes": 6011
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-59841c3ba5de53b49abf6882316f4d61a79eb697d5d824b11309adc568049935.mp4",
+        "sha256": "59841c3ba5de53b49abf6882316f4d61a79eb697d5d824b11309adc568049935",
+        "sizeBytes": 7979286
+      }
+    },
+    {
+      "id": "xhs:6b2415cc000000002903df71",
+      "title": "疯狂的狐狸",
+      "originalTitle": "疯狂的狐狸🦊｜白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2415cc000000002903df71",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [
+        "双人",
+        "双人舞",
+        "对照版"
+      ],
+      "durationSeconds": 9.56517,
+      "width": 1078,
+      "height": 1218,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-f29becc6f7a043f1035459e2177930092e408e8e1e5ced38dc407a3cc45cb3f4.jpg",
+        "sha256": "f29becc6f7a043f1035459e2177930092e408e8e1e5ced38dc407a3cc45cb3f4",
+        "sizeBytes": 23238
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0522b72695df97c8e7e398c0997af4c49fd36e569ff7b9594e00b94faca610ea.mp4",
+        "sha256": "0522b72695df97c8e7e398c0997af4c49fd36e569ff7b9594e00b94faca610ea",
+        "sizeBytes": 4500121
+      }
+    },
+    {
+      "id": "xhs:6b24166d0000000014022530",
+      "title": "JenLisa 进行曲",
+      "originalTitle": "JenLisa进行曲舞蹈 | 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b24166d0000000014022530",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "女团舞"
+      ],
+      "durationSeconds": 10.377868,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-22031835b2b9f812101de87fbfcf8cc9afcaa2c1ed63b49692da9e557d8c070f.jpg",
+        "sha256": "22031835b2b9f812101de87fbfcf8cc9afcaa2c1ed63b49692da9e557d8c070f",
+        "sizeBytes": 5865
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-bfc642566ccb0784d79cc9dd1d8740a7939100e7194851b3ed151a589c4a5027.mp4",
+        "sha256": "bfc642566ccb0784d79cc9dd1d8740a7939100e7194851b3ed151a589c4a5027",
+        "sizeBytes": 2928443
+      }
+    },
+    {
+      "id": "xhs:6b249cad000000002a00c52c",
+      "title": "简单的美｜双人捧花",
+      "originalTitle": "简单的美",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b249cad000000002a00c52c",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "捧花",
+        "情侣"
+      ],
+      "durationSeconds": 30.093061,
+      "width": 3840,
+      "height": 2160,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-6fc20ba369829f2d1a5617a98c14c0644373eb4781d4b8ba1b266e038fe1d40f.jpg",
+        "sha256": "6fc20ba369829f2d1a5617a98c14c0644373eb4781d4b8ba1b266e038fe1d40f",
+        "sizeBytes": 8194
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-99ff0a8fd18d66346c0c50a2f2ea89fc85b5c2f457d2da099223d8f0a2b48d73.mp4",
+        "sha256": "99ff0a8fd18d66346c0c50a2f2ea89fc85b5c2f457d2da099223d8f0a2b48d73",
+        "sizeBytes": 22786212
+      }
+    },
+    {
+      "id": "xhs:6b24bec20000000028022b02",
+      "title": "出来玩就和男友这样拍",
+      "originalTitle": "出来玩就和男友这样拍!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b24bec20000000028022b02",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "情侣",
+        "互动"
+      ],
+      "durationSeconds": 12.353016,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-ef8117f80a8bbb553b07e631b5adbc7e633580f65664e0adad9456c14e588bd2.jpg",
+        "sha256": "ef8117f80a8bbb553b07e631b5adbc7e633580f65664e0adad9456c14e588bd2",
+        "sizeBytes": 8181
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-6e669873f381543847a61a99f1707045f528bde8c344d0e0423d2df45633e1a8.mp4",
+        "sha256": "6e669873f381543847a61a99f1707045f528bde8c344d0e0423d2df45633e1a8",
+        "sizeBytes": 12505153
+      }
+    },
+    {
+      "id": "xhs:6b25267b0000000013008088",
+      "title": "Alone",
+      "originalTitle": "alone!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b25267b0000000013008088",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "多人",
+        "编舞",
+        "队形"
+      ],
+      "durationSeconds": 14.907211,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-4bb29b42c95513f7e7bcf976bbe378305dc203c7a51ee7daa3fecdd00bdc6994.jpg",
+        "sha256": "4bb29b42c95513f7e7bcf976bbe378305dc203c7a51ee7daa3fecdd00bdc6994",
+        "sizeBytes": 15584
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b796b005ee724f186cdd773eda8a8421140d21f72c84bbb6794fe8cacbacad59.mp4",
+        "sha256": "b796b005ee724f186cdd773eda8a8421140d21f72c84bbb6794fe8cacbacad59",
+        "sizeBytes": 22345158
+      }
+    },
+    {
+      "id": "xhs:6b254d860000000013008393",
+      "title": "男友力 MAX",
+      "originalTitle": "男友力MAX!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b254d860000000013008393",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "情侣",
+        "抱起"
+      ],
+      "durationSeconds": 8.1,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c2e5d11723265f72d6bb865bbc6ec9941c7d4ee99334fc54243c704a0f0376d9.jpg",
+        "sha256": "c2e5d11723265f72d6bb865bbc6ec9941c7d4ee99334fc54243c704a0f0376d9",
+        "sizeBytes": 8811
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-9a5b5eefd9ee107e544db1a19f760463510bab563c3efb3567ad8403522aac06.mp4",
+        "sha256": "9a5b5eefd9ee107e544db1a19f760463510bab563c3efb3567ad8403522aac06",
+        "sizeBytes": 1666230
+      }
+    },
+    {
+      "id": "xhs:6b25ec21000000000202f429",
+      "title": "对我一点点心动",
+      "originalTitle": "对我一点点心动💓复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b25ec21000000000202f429",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "情侣",
+        "托举",
+        "圣诞树"
+      ],
+      "durationSeconds": 12.2,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-637151ee4875b8a10398c4246f6db383977d46dc29705375aa1077b8020e07b3.jpg",
+        "sha256": "637151ee4875b8a10398c4246f6db383977d46dc29705375aa1077b8020e07b3",
+        "sizeBytes": 25939
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-807bf3f23b75706929d74ecfc7f2905d3a80f6db7a9c62f63f8360de86dbed87.mp4",
+        "sha256": "807bf3f23b75706929d74ecfc7f2905d3a80f6db7a9c62f63f8360de86dbed87",
+        "sizeBytes": 6337254
+      }
+    },
+    {
+      "id": "xhs:6b262721000000002a0127f8",
+      "title": "只要你对我说，快到我身边来",
+      "originalTitle": "只要你对我说，快到我身边来！复刻⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b262721000000002a0127f8",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [
+        "双人",
+        "牵手",
+        "双人舞"
+      ],
+      "durationSeconds": 11.075918,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9896b195645607d6f27a80220b1669d5a81c170f85715f315cddb8554641ed9f.jpg",
+        "sha256": "9896b195645607d6f27a80220b1669d5a81c170f85715f315cddb8554641ed9f",
+        "sizeBytes": 9277
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e0f75ff974489e142ab8ae2fc51e85fef53194dcd30cf971545c4508a6ecb4bb.mp4",
+        "sha256": "e0f75ff974489e142ab8ae2fc51e85fef53194dcd30cf971545c4508a6ecb4bb",
+        "sizeBytes": 12414955
+      }
+    },
+    {
+      "id": "xhs:6b262f3e00000000040248b2",
+      "title": "秋去冬来",
+      "originalTitle": "秋去冬来",
+      "creator": "💋巧克力圣代🍫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b262f3e00000000040248b2",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "雪景",
+        "围巾"
+      ],
+      "durationSeconds": 7.616145,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8a1c9b5bbc08d77d75bb265b5680bb306a2da6f264e00a23477efb4a3976deaf.jpg",
+        "sha256": "8a1c9b5bbc08d77d75bb265b5680bb306a2da6f264e00a23477efb4a3976deaf",
+        "sizeBytes": 8159
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-0f7d8e9cb217efd6b75d61935550dbc1dc810f51bbe8f50102d36503b527a1c9.mp4",
+        "sha256": "0f7d8e9cb217efd6b75d61935550dbc1dc810f51bbe8f50102d36503b527a1c9",
+        "sizeBytes": 1438387
+      }
+    },
+    {
+      "id": "xhs:6b265c55000000000a03e4d1",
+      "title": "牵丝线｜分解镜面教学",
+      "originalTitle": "《牵丝线》分解镜面教学视频",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b265c55000000000a03e4d1",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "古典舞",
+        "镜面教学"
+      ],
+      "durationSeconds": 76.833379,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d5150bdf5f1b1b40b11b36d06a1f420f9e2588059a09adc3c7cdccb015572eb9.jpg",
+        "sha256": "d5150bdf5f1b1b40b11b36d06a1f420f9e2588059a09adc3c7cdccb015572eb9",
+        "sizeBytes": 16229
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e061f4298f2ce61f938f4870ab771dca9e0c3e737b29cbc08d7b33fd8d997094.mp4",
+        "sha256": "e061f4298f2ce61f938f4870ab771dca9e0c3e737b29cbc08d7b33fd8d997094",
+        "sizeBytes": 17433140
+      }
+    },
+    {
+      "id": "xhs:6b265cc9000000000401d653",
+      "title": "曼妙扇子舞",
+      "originalTitle": "曼妙扇子舞 ｜ 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b265cc9000000000401d653",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "扇子舞",
+        "道具"
+      ],
+      "durationSeconds": 21.223039,
+      "width": 1920,
+      "height": 1080,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-c5136549e5397a8c0b846afff8299dcef5fde5fcc1823d42b765d82ae333ef68.jpg",
+        "sha256": "c5136549e5397a8c0b846afff8299dcef5fde5fcc1823d42b765d82ae333ef68",
+        "sizeBytes": 6284
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-20b6383cf9b12e5ec08ce364b12eb656c16b4889fcd3ee25fe50a0042112dcc7.mp4",
+        "sha256": "20b6383cf9b12e5ec08ce364b12eb656c16b4889fcd3ee25fe50a0042112dcc7",
+        "sizeBytes": 4332401
+      }
+    },
+    {
+      "id": "xhs:6b265e27000000000a03f16e",
+      "title": "第22课｜我恨明月不照我",
+      "originalTitle": "第22课 | 《我恨明月不照我》",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b265e27000000000a03f16e",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [
+        "双人",
+        "古典舞",
+        "双人舞"
+      ],
+      "durationSeconds": 28.457878,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-28a4aad356665c0b5f9687a13ae26faf1a9465909eb8dbb63ab2a3297571a2c1.jpg",
+        "sha256": "28a4aad356665c0b5f9687a13ae26faf1a9465909eb8dbb63ab2a3297571a2c1",
+        "sizeBytes": 8111
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b7d43adc22983994f0ab8c583dcb1571ab9741f34438eea01f64e479324e1235.mp4",
+        "sha256": "b7d43adc22983994f0ab8c583dcb1571ab9741f34438eea01f64e479324e1235",
+        "sizeBytes": 11699069
+      }
+    },
+    {
+      "id": "xhs:6b269826000000002a0065f4",
+      "title": "BLACKPINK 玩火",
+      "originalTitle": "Blackpink玩火🔥｜白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b269826000000002a0065f4",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "四人",
+        "女团舞"
+      ],
+      "durationSeconds": 11.004807,
+      "width": 1080,
+      "height": 1920,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-8501d5bd85ef9bc925930c857ce5414746144c7ae353d128799d8559b58f51b9.jpg",
+        "sha256": "8501d5bd85ef9bc925930c857ce5414746144c7ae353d128799d8559b58f51b9",
+        "sizeBytes": 11265
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-811a058c423b17af9bb4747d88fc6f31ea28c4b35a555032931987b16f89de08.mp4",
+        "sha256": "811a058c423b17af9bb4747d88fc6f31ea28c4b35a555032931987b16f89de08",
+        "sizeBytes": 3455909
+      }
+    },
+    {
+      "id": "xhs:6b2731c2000000002501f89c",
+      "title": "谁说白模亲亲不甜",
+      "originalTitle": "谁说白模亲亲不甜？复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2731c2000000002501f89c",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "双人",
+        "情侣",
+        "亲吻"
+      ],
+      "durationSeconds": 12.120816,
+      "width": 2160,
+      "height": 3840,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e32216a06ee55c674b30aab0bb9642ef114b4540f2499890e9900124e5abcf01.jpg",
+        "sha256": "e32216a06ee55c674b30aab0bb9642ef114b4540f2499890e9900124e5abcf01",
+        "sizeBytes": 7874
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-b5e74154231391c9e4b104c8a87e905cc45cdc70c0776ceb59bf2f3db3b7cfb9.mp4",
+        "sha256": "b5e74154231391c9e4b104c8a87e905cc45cdc70c0776ceb59bf2f3db3b7cfb9",
+        "sizeBytes": 16370494
       }
     }
   ]
