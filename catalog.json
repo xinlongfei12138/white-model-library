@@ -8573,6 +8573,36 @@
       }
     },
     {
+      "id": "xhs:6b2a9366000000000a03f094",
+      "title": "新年倒计时手势舞",
+      "originalTitle": "新年倒计时🔔手势舞 | 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2a9366000000000a03f094",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [
+        "单人",
+        "手势舞",
+        "新年",
+        "倒计时"
+      ],
+      "durationSeconds": 22.035782,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-2ddbdda3fd8458861b46a6e5244722c086ce75a75852ded554bd1a5f4e429623.jpg",
+        "sha256": "2ddbdda3fd8458861b46a6e5244722c086ce75a75852ded554bd1a5f4e429623",
+        "sizeBytes": 7542
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-37e64acfab3f090a868674811b10523352e9c9c0bbcff870917cc61024818b9a.mp4",
+        "sha256": "37e64acfab3f090a868674811b10523352e9c9c0bbcff870917cc61024818b9a",
+        "sizeBytes": 1561456
+      }
+    },
+    {
       "id": "xhs:6b2a945c000000000401a321",
       "title": "第24课｜关山酒",
       "originalTitle": "第24课 | 《关山酒》",
@@ -8629,6 +8659,269 @@
         "assetName": "video-9e7b5d531a2c4f2ff21012421a204bcb5d9d54a9723ac1915cdd1d98fefe0445.mp4",
         "sha256": "9e7b5d531a2c4f2ff21012421a204bcb5d9d54a9723ac1915cdd1d98fefe0445",
         "sizeBytes": 1840576
+      }
+    },
+    {
+      "id": "xhs:6b2ba8c6000000000902f0b8",
+      "title": "撒娇版手势舞",
+      "originalTitle": "撒娇版白模手势舞，可以直接用",
+      "creator": "白模舞蹈动作教学",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2ba8c6000000000902f0b8",
+      "category": "dance",
+      "subcategory": "hand",
+      "tags": [
+        "单人",
+        "手势舞",
+        "撒娇"
+      ],
+      "durationSeconds": 14.071315,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-0552119fec833fb5ce537a544a4bc1a9721a0991f1e45ed9eb53847266148ac9.jpg",
+        "sha256": "0552119fec833fb5ce537a544a4bc1a9721a0991f1e45ed9eb53847266148ac9",
+        "sizeBytes": 8974
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-93ced6cfeb9854bf95ea2415a43adbc5f7620a1ea5fe925bc5708f5f993698b3.mp4",
+        "sha256": "93ced6cfeb9854bf95ea2415a43adbc5f7620a1ea5fe925bc5708f5f993698b3",
+        "sizeBytes": 1480166
+      }
+    },
+    {
+      "id": "xhs:6b2bb3540000000028011754",
+      "title": "滑铲守护｜多人互动",
+      "originalTitle": "我将以滑铲出场，守护我的女孩!",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2bb3540000000028011754",
+      "category": "performance",
+      "subcategory": "interaction",
+      "tags": [
+        "多人",
+        "互动",
+        "守护",
+        "滑铲"
+      ],
+      "durationSeconds": 12.376236,
+      "width": 1280,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-55d22cf4cc391ec5d1d6f884eb64e21d77f99c8ca8455c3d03343e4e1f8899ef.jpg",
+        "sha256": "55d22cf4cc391ec5d1d6f884eb64e21d77f99c8ca8455c3d03343e4e1f8899ef",
+        "sizeBytes": 8777
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-37f0ab907c3503c1380b8c274b70a0fc468b07c0e8e2be561e1d0ac5d1a6d847.mp4",
+        "sha256": "37f0ab907c3503c1380b8c274b70a0fc468b07c0e8e2be561e1d0ac5d1a6d847",
+        "sizeBytes": 1355571
+      }
+    },
+    {
+      "id": "xhs:6b2ca26b000000002903e606",
+      "title": "圣诞顺拐节奏",
+      "originalTitle": "享受圣诞顺拐节奏🎄 复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2ca26b000000002903e606",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "圣诞",
+        "律动"
+      ],
+      "durationSeconds": 12.966667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-241adb1dc4e52da45dbf2475679ddde060c8702947d6dac7547d0bced1bca83b.jpg",
+        "sha256": "241adb1dc4e52da45dbf2475679ddde060c8702947d6dac7547d0bced1bca83b",
+        "sizeBytes": 6489
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-07036bdba6264970731966765be55030250a3a175a044f318fdf1a434978d818.mp4",
+        "sha256": "07036bdba6264970731966765be55030250a3a175a044f318fdf1a434978d818",
+        "sizeBytes": 1556554
+      }
+    },
+    {
+      "id": "xhs:6b2cbaee0000000028021f8d",
+      "title": "圣诞节双人舞",
+      "originalTitle": "圣诞节🎄双人舞｜白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2cbaee0000000028021f8d",
+      "category": "dance",
+      "subcategory": "duet",
+      "tags": [
+        "双人",
+        "圣诞",
+        "双人舞"
+      ],
+      "durationSeconds": 22.709161,
+      "width": 480,
+      "height": 854,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-15861a3d73666fd859442fa7f6496a6e1505feb1919bd2461c068595400a48ac.jpg",
+        "sha256": "15861a3d73666fd859442fa7f6496a6e1505feb1919bd2461c068595400a48ac",
+        "sizeBytes": 11807
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-bd079f174249b4ec6c821c5608a5db8932c7ca80341255a1029c929b9dcb5801.mp4",
+        "sha256": "bd079f174249b4ec6c821c5608a5db8932c7ca80341255a1029c929b9dcb5801",
+        "sizeBytes": 1427431
+      }
+    },
+    {
+      "id": "xhs:6b2cbbba000000001003fe79",
+      "title": "热辣女团舞",
+      "originalTitle": "热辣女团舞🔥｜白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2cbbba000000001003fe79",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "多人",
+        "女团舞",
+        "齐舞"
+      ],
+      "durationSeconds": 32.322245,
+      "width": 640,
+      "height": 640,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-e4c7814ab764a34f479d80007311658b2e6a01e63f9c4e8ae6a1afa265660618.jpg",
+        "sha256": "e4c7814ab764a34f479d80007311658b2e6a01e63f9c4e8ae6a1afa265660618",
+        "sizeBytes": 22048
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-8dce019f1e19d2dbe5cbb50f3864791f5fc81bf86b49ecf36f30e9cc078e69d0.mp4",
+        "sha256": "8dce019f1e19d2dbe5cbb50f3864791f5fc81bf86b49ecf36f30e9cc078e69d0",
+        "sizeBytes": 2858466
+      }
+    },
+    {
+      "id": "xhs:6b2cfa950000000006027a2d",
+      "title": "酒窝摇",
+      "originalTitle": "酒窝摇白膜视频素材，可以直接使用",
+      "creator": "白模舞蹈动作教学",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2cfa950000000006027a2d",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "舞蹈",
+        "律动"
+      ],
+      "durationSeconds": 23.08068,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-9b15eb3d9bba5640988dd57ebc3ac96f8696d6fe80f8d4dad0dc7366a45b69fd.jpg",
+        "sha256": "9b15eb3d9bba5640988dd57ebc3ac96f8696d6fe80f8d4dad0dc7366a45b69fd",
+        "sizeBytes": 9199
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-dc07728bfffbf9f6d1462123fd56ef0b0e37ceca17b20015c73813ee7befaca8.mp4",
+        "sha256": "dc07728bfffbf9f6d1462123fd56ef0b0e37ceca17b20015c73813ee7befaca8",
+        "sizeBytes": 1815455
+      }
+    },
+    {
+      "id": "xhs:6b2cffb5000000002a013902",
+      "title": "剑术守护｜白模动作",
+      "originalTitle": "我将用我的剑保护我的女孩!复刻提示词⬇️",
+      "creator": "phetru（冲刺5万粉）",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2cffb5000000002a013902",
+      "category": "sports",
+      "subcategory": "martial-arts",
+      "tags": [
+        "单人",
+        "剑术",
+        "守护",
+        "武术"
+      ],
+      "durationSeconds": 25.133333,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-d6dbdd88f850a995fea134ace08f3a337de96dad632fe328fc2941944a065b17.jpg",
+        "sha256": "d6dbdd88f850a995fea134ace08f3a337de96dad632fe328fc2941944a065b17",
+        "sizeBytes": 8489
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-96f29a37d9ac4006d8e9a382f411142ad7f59fba3a42d4e9d126e144e5f0a536.mp4",
+        "sha256": "96f29a37d9ac4006d8e9a382f411142ad7f59fba3a42d4e9d126e144e5f0a536",
+        "sizeBytes": 5114115
+      }
+    },
+    {
+      "id": "xhs:6b2d0b0e000000001203c929",
+      "title": "关山酒｜分解镜面教学",
+      "originalTitle": "《关山酒》分解镜面教学视频",
+      "creator": "白模扒舞集",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2d0b0e000000001203c929",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "单人",
+        "古典舞",
+        "镜面教学"
+      ],
+      "durationSeconds": 25.366667,
+      "width": 720,
+      "height": 1280,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-85e639deffef5d0c230d15c858bb8f9885dd8a69026e60b59cb71bf810fb4eaa.jpg",
+        "sha256": "85e639deffef5d0c230d15c858bb8f9885dd8a69026e60b59cb71bf810fb4eaa",
+        "sizeBytes": 18343
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-e923639976f4253de102b0e5668ed82c85e754da68e928cad448e03255a7cb35.mp4",
+        "sha256": "e923639976f4253de102b0e5668ed82c85e754da68e928cad448e03255a7cb35",
+        "sizeBytes": 2406809
+      }
+    },
+    {
+      "id": "xhs:6b2d194d000000001402100b",
+      "title": "咆哮 Cover 团舞",
+      "originalTitle": "咆哮Cover团舞 | 白模拆解",
+      "creator": "左君",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b2d194d000000001402100b",
+      "category": "dance",
+      "subcategory": "trending",
+      "tags": [
+        "多人",
+        "团舞",
+        "齐舞"
+      ],
+      "durationSeconds": 10.100703,
+      "width": 960,
+      "height": 720,
+      "thumbnail": {
+        "releaseTag": "media-v1",
+        "assetName": "cover-75292f8c60b7cc6b7c64ef1365cfbf58aeb9b08b7741f00bc42f83cb82626e1a.jpg",
+        "sha256": "75292f8c60b7cc6b7c64ef1365cfbf58aeb9b08b7741f00bc42f83cb82626e1a",
+        "sizeBytes": 15741
+      },
+      "video": {
+        "releaseTag": "media-v1",
+        "assetName": "video-1ca6a23e84ae15d7469215a97a8c8c7bc65ccbfcad9f9c456393ef27a4e8d05d.mp4",
+        "sha256": "1ca6a23e84ae15d7469215a97a8c8c7bc65ccbfcad9f9c456393ef27a4e8d05d",
+        "sizeBytes": 1529558
       }
     }
   ]
